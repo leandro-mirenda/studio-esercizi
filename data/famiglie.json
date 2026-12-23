@@ -233,6 +233,55 @@
     "reverse-pec-deck": "Come il Reverse Fly, ma alla macchina.",
     "face-pull": "Parente: tiri la corda verso il viso."
    }
+  },
+  {
+   "id": "croci",
+   "nome": "Croci (petto)",
+   "colore": "#FF7B7B",
+   "idea": "Chiudi le braccia ad arco, gomiti quasi fermi.",
+   "base": "dumbbell-fly",
+   "varianti": {
+    "incline-dumbbell-fly": "Panca inclinata: più petto alto.",
+    "cable-crossover": "Ai cavi, dall'alto verso il basso.",
+    "low-to-high-cable-fly": "Ai cavi, dal basso verso l'alto.",
+    "pec-deck": "Percorso guidato dalla macchina."
+   }
+  },
+  {
+   "id": "leg-curl",
+   "nome": "Leg Curl (femorali)",
+   "colore": "#FFA94D",
+   "idea": "Piega il ginocchio contro resistenza.",
+   "base": "lying-leg-curl",
+   "varianti": {
+    "seated-leg-curl": "Da seduto: anche piegate.",
+    "swiss-ball-leg-curl": "Su palla, con il bacino sollevato.",
+    "nordic-curl": "Corpo libero, freni la discesa: avanzato."
+   }
+  },
+  {
+   "id": "glutei",
+   "nome": "Glutei",
+   "colore": "#2ED9A8",
+   "idea": "Porta l'anca in estensione.",
+   "base": "hip-thrust",
+   "varianti": {
+    "glute-bridge": "A terra: più semplice.",
+    "single-leg-hip-thrust": "Una gamba alla volta.",
+    "cable-glute-kickback": "Gamba indietro, al cavo.",
+    "hip-abduction-machine": "Parente: apri le gambe invece di estendere l'anca."
+   }
+  },
+  {
+   "id": "polpacci",
+   "nome": "Polpacci",
+   "colore": "#5BB4FF",
+   "idea": "Alza i talloni con tutto il range.",
+   "base": "calf-raise",
+   "varianti": {
+    "seated-calf-raise": "Seduto, a ginocchia piegate: lavora di più il soleo.",
+    "leg-press-calf-raise": "Spingi con le punte sulla pressa."
+   }
   }
  ],
  "casi": [
@@ -615,6 +664,76 @@
     "cable-curl"
    ],
    "perche": "Allena spalla posteriore e rotatori esterni."
+  },
+  {
+   "q": "Principiante: croci per il petto con percorso guidato.",
+   "giusta": "pec-deck",
+   "altre": [
+    "dumbbell-fly",
+    "incline-dumbbell-fly",
+    "cable-crossover"
+   ],
+   "perche": "La macchina guida il gesto."
+  },
+  {
+   "q": "Vuoi croci dal basso verso l'alto, per la parte alta del petto.",
+   "giusta": "low-to-high-cable-fly",
+   "altre": [
+    "cable-crossover",
+    "pec-deck",
+    "dumbbell-fly"
+   ],
+   "perche": "La direzione va verso l'alto."
+  },
+  {
+   "q": "Vuoi allenare i femorali a corpo libero, con un atleta avanzato.",
+   "giusta": "nordic-curl",
+   "altre": [
+    "seated-leg-curl",
+    "lying-leg-curl",
+    "swiss-ball-leg-curl"
+   ],
+   "perche": "È molto impegnativo in discesa."
+  },
+  {
+   "q": "A casa con una palla: quale leg curl?",
+   "giusta": "swiss-ball-leg-curl",
+   "altre": [
+    "lying-leg-curl",
+    "seated-leg-curl",
+    "nordic-curl"
+   ],
+   "perche": "Serve solo la palla."
+  },
+  {
+   "q": "Principiante assoluto: primo esercizio per i glutei, a terra.",
+   "giusta": "glute-bridge",
+   "altre": [
+    "hip-thrust",
+    "single-leg-hip-thrust",
+    "cable-glute-kickback"
+   ],
+   "perche": "Semplice e senza attrezzi."
+  },
+  {
+   "q": "Vuoi confrontare destra e sinistra nel lavoro dei glutei.",
+   "giusta": "single-leg-hip-thrust",
+   "altre": [
+    "hip-thrust",
+    "glute-bridge",
+    "hip-abduction-machine"
+   ],
+   "perche": "Lavora un lato alla volta."
+  },
+  {
+   "q": "Vuoi dare più lavoro al soleo.",
+   "giusta": "seated-calf-raise",
+   "altre": [
+    "calf-raise",
+    "leg-press-calf-raise",
+    "leg-extension"
+   ],
+   "perche": "A ginocchio piegato il gastrocnemio aiuta meno."
   }
  ]
 }
