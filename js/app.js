@@ -68,7 +68,7 @@ function scheda(e) {
   const mini = v ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="" loading="lazy">` : ic(cat(e.cat[0]).icona);
   return `<a class="es" href="#/e/${e.id}" style="--c:${colore(e)}"><span class="mini">${mini}</span><span class="corpo">
     <strong>${esc(e.nome)}</strong><span class="tenue">${esc(e.it)}</span>
-    <span class="avvolgi">${tagCat(e)}</span></span>${io.pref[e.id] ? `<span aria-label="Preferito" style="color:#FF7B7B">${ic('cuore')}</span>` : ''}</a>`;
+    <span class="avvolgi">${tagCat(e)}</span></span>${io.pref[e.id] ? `<span aria-label="Preferito" style="color:#B3261E">${ic('cuore')}</span>` : ''}</a>`;
 }
 const griglia = (lista, vuoto) => lista.length ? `<div class="griglia">${lista.map(scheda).join('')}</div>` : `<p class="vuoto">${vuoto}</p>`;
 
@@ -161,15 +161,15 @@ function vistaScheda(e) {
     ${boxFamiglia(e)}
     <h2>Come sto?</h2><div class="avvolgi">${Object.entries(STATI).map(([k, n]) => `<button data-stato="${k}" data-id="${e.id}" aria-pressed="${statoDi(e.id) === k}">${n}</button>`).join('')}</div>
     <h2>${ic('corpo')}Muscoli</h2><div class="carta">${figura(e.m1, e.m2, false, BASE.muscoli)}
-      <p><span class="pallino" style="background:#FF6B6B"></span><b>Principali:</b> ${muscoli(e.m1)}</p>
-      <p><span class="pallino" style="background:#FFD43B"></span><b>Secondari:</b> ${muscoli(e.m2)}</p></div>
+      <p><span class="pallino" style="background:#E0453A"></span><b>Principali:</b> ${muscoli(e.m1)}</p>
+      <p><span class="pallino" style="background:#F2B705"></span><b>Secondari:</b> ${muscoli(e.m2)}</p></div>
     <h2>${ic('lista')}Passo per passo</h2><ol class="passi">${e.passi.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
     <h2>${ic('ok')}3 punti chiave</h2><div class="carta"><ul class="lista">${e.punti.map(p => punto('ok', 'ok', esc(p))).join('')}</ul></div>
     <h2>${ic('att')}3 errori comuni</h2><div class="carta"><ul class="lista">${e.errori.map(([er, c]) => punto('att', 'att', `<b>${esc(er)}</b><br><span class="ok">→ ${esc(c)}</span>`)).join('')}</ul></div>
     <h2>Più facile e più difficile</h2><div class="griglia">${collegato(e.facile, 'giu', 'Più facile')}${collegato(e.difficile, 'su', 'Più difficile')}</div>
     <h2>${ic('timer')}Serie e tempi indicativi</h2><div class="carta">${e.dosi.map(([o, t]) => `<p><b>${esc(o)}:</b> ${esc(t)}</p>`).join('')}</div>
     ${e.standard ? `<h2>Standard ufficiale</h2><div class="carta"><p>${esc(e.standard.testo)}</p><a class="tenue" style="text-decoration:underline" target="_blank" rel="noopener" href="${esc(e.standard.fonte)}">Fonte CrossFit</a></div>` : ''}
-    <h2>${ic('att')}Precauzioni</h2><div class="carta" style="border:1px solid #FFD43B"><ul class="lista">${e.prec.map(p => punto('att', 'att', esc(p))).join('')}</ul></div>
+    <h2>${ic('att')}Precauzioni</h2><div class="carta" style="border:2px solid #7A5A00"><ul class="lista">${e.prec.map(p => punto('att', 'att', esc(p))).join('')}</ul></div>
     <h2>${ic('matita')}Le mie note</h2><textarea data-nota="${e.id}" aria-label="Le mie note" placeholder="Scrivi qui. Si salva da solo.">${esc(io.note[e.id] || '')}</textarea></div>`;
 }
 

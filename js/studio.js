@@ -64,7 +64,7 @@ function vistaCarte() {
   if (!carte.coda.length) {
     return `${testata('Flashcard')}<div class="carta" style="text-align:center">
       <h2 style="justify-content:center">${carte.totale ? 'Giro finito' : 'Niente da studiare qui oggi'}</h2>
-      ${carte.totale ? `<p class="ok">Sì: ${carte.voti[2]}</p><p class="att">Quasi: ${carte.voti[1]}</p><p style="color:#FF7B7B">No: ${carte.voti[0]}</p>` : ''}
+      ${carte.totale ? `<p class="ok">Sì: ${carte.voti[2]}</p><p class="att">Quasi: ${carte.voti[1]}</p><p style="color:#B3261E">No: ${carte.voti[0]}</p>` : ''}
       <button data-avvia="carte" style="margin-top:12px">Altro giro</button></div>`;
   }
   const c = carte.coda[0], e = PER_ID[c.id], d = DOMANDE_CARTA[c.tipo];
@@ -73,7 +73,7 @@ function vistaCarte() {
       <h2>${esc(e.nome)}</h2><p class="tenue">${esc(e.it)}</p><p class="domanda">${d.q}</p>
       ${carte.girata ? `<div class="risposta">${d.r(e)}<a class="tasto" href="#/e/${e.id}">Apri la scheda</a></div>` : ''}</div>
     ${carte.girata ? `<p class="tenue" style="text-align:center">La sapevi?</p><div class="voti">
-        <button data-voto="0" style="--c:#FF7B7B">✕ No</button><button data-voto="1" style="--c:#FFD43B">~ Quasi</button><button data-voto="2" style="--c:#2ED9A8">✓ Sì</button></div>`
+        <button data-voto="0" style="--c:#B3261E">✕ No</button><button data-voto="1" style="--c:#7A5A00">~ Quasi</button><button data-voto="2" style="--c:#0B6B4F">✓ Sì</button></div>`
       : '<button data-gira class="grandissimo">Gira la carta</button>'}`;
 }
 
