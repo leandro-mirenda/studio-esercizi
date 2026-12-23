@@ -2,22 +2,22 @@
  "temi": {
   "bio": {
    "nome": "Biomeccanica",
-   "colore": "#FF9F7B",
+   "colore": "#A3401C",
    "icona": "corpo"
   },
   "ene": {
    "nome": "Sistemi energetici",
-   "colore": "#FFD43B",
+   "colore": "#7A5A00",
    "icona": "fulmine"
   },
   "pro": {
    "nome": "Programmazione",
-   "colore": "#5BB4FF",
+   "colore": "#1A5BB8",
    "icona": "lista"
   },
   "rec": {
    "nome": "Recupero",
-   "colore": "#2ED9A8",
+   "colore": "#0B6B4F",
    "icona": "luna"
   }
  },

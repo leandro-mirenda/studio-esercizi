@@ -4,49 +4,49 @@
    "id": "sc",
    "nome": "Strength & Conditioning",
    "breve": "Strength",
-   "colore": "#FF7B7B",
+   "colore": "#B3261E",
    "icona": "barbell"
   },
   {
    "id": "fun",
    "nome": "Allenamento funzionale",
    "breve": "Funzionale",
-   "colore": "#FFA94D",
+   "colore": "#9A4A00",
    "icona": "kettle"
   },
   {
    "id": "mob",
    "nome": "Mobilità",
    "breve": "Mobilità",
-   "colore": "#2ED9A8",
+   "colore": "#0B6B4F",
    "icona": "ruota"
   },
   {
    "id": "fle",
    "nome": "Flessibilità",
    "breve": "Flessibilità",
-   "colore": "#B99AFF",
+   "colore": "#6339B5",
    "icona": "allunga"
   },
   {
    "id": "cf",
    "nome": "CrossFit",
    "breve": "CrossFit",
-   "colore": "#5BB4FF",
+   "colore": "#1A5BB8",
    "icona": "anelli"
   },
   {
    "id": "hy",
    "nome": "Hyrox",
    "breve": "Hyrox",
-   "colore": "#FFD43B",
+   "colore": "#7A5A00",
    "icona": "corsa"
   },
   {
    "id": "pal",
    "nome": "Palestra",
    "breve": "Palestra",
-   "colore": "#FF8AC2",
+   "colore": "#A82562",
    "icona": "barbell"
   }
  ],

@@ -3,7 +3,7 @@
   {
    "id": "crunch",
    "nome": "Crunch",
-   "colore": "#5BB4FF",
+   "colore": "#1A5BB8",
    "idea": "Arrotoli il busto: si staccano le scapole, non le anche.",
    "base": "crunch",
    "varianti": {
@@ -17,7 +17,7 @@
   {
    "id": "sit-up",
    "nome": "Sit-up",
-   "colore": "#FFA94D",
+   "colore": "#9A4A00",
    "idea": "Sali fino a seduto: lavorano anche i flessori dell'anca.",
    "base": "floor-sit-up",
    "varianti": {
@@ -29,7 +29,7 @@
   {
    "id": "gambe",
    "nome": "Gambe e bacino",
-   "colore": "#2ED9A8",
+   "colore": "#0B6B4F",
    "idea": "Muovi il bacino verso il petto, non il contrario.",
    "base": "reverse-crunch",
    "varianti": {
@@ -42,7 +42,7 @@
   {
    "id": "plank",
    "nome": "Plank e anti-estensione",
-   "colore": "#FFD43B",
+   "colore": "#7A5A00",
    "idea": "Il busto resiste: la zona lombare non si inarca.",
    "base": "plank",
    "varianti": {
@@ -57,7 +57,7 @@
   {
    "id": "lato",
    "nome": "Lato del busto",
-   "colore": "#B99AFF",
+   "colore": "#6339B5",
    "idea": "Obliqui e fianco: tieni o pieghi di lato.",
    "base": "side-plank",
    "varianti": {
@@ -71,7 +71,7 @@
   {
    "id": "rotazione",
    "nome": "Rotazione e anti-rotazione",
-   "colore": "#FF7B7B",
+   "colore": "#B3261E",
    "idea": "Il busto crea la rotazione, oppure la blocca.",
    "base": "pallof-press",
    "varianti": {
@@ -86,7 +86,7 @@
   {
    "id": "squat",
    "nome": "Squat",
-   "colore": "#FF7B7B",
+   "colore": "#B3261E",
    "idea": "Piega anche e ginocchia insieme, poi risali.",
    "base": "back-squat",
    "varianti": {
@@ -104,7 +104,7 @@
   {
    "id": "stacco",
    "nome": "Stacco",
-   "colore": "#FFA94D",
+   "colore": "#9A4A00",
    "idea": "Il movimento parte dalle anche, con la schiena neutra.",
    "base": "deadlift",
    "varianti": {
@@ -121,7 +121,7 @@
   {
    "id": "affondi",
    "nome": "Affondi e una gamba",
-   "colore": "#2ED9A8",
+   "colore": "#0B6B4F",
    "idea": "Una gamba lavora più dell'altra: forza ed equilibrio.",
    "base": "split-squat",
    "varianti": {
@@ -138,7 +138,7 @@
   {
    "id": "panca",
    "nome": "Panca e spinte avanti",
-   "colore": "#FF7B7B",
+   "colore": "#B3261E",
    "idea": "Spingi il peso lontano dal petto.",
    "base": "bench-press",
    "varianti": {
@@ -153,7 +153,7 @@
   {
    "id": "sopra-testa",
    "nome": "Spinta sopra la testa",
-   "colore": "#FFA94D",
+   "colore": "#9A4A00",
    "idea": "Spingi in alto con il busto fermo.",
    "base": "overhead-press",
    "varianti": {
@@ -167,7 +167,7 @@
   {
    "id": "rematore",
    "nome": "Rematore",
-   "colore": "#5BB4FF",
+   "colore": "#1A5BB8",
    "idea": "Tira il peso verso il busto.",
    "base": "bent-over-row",
    "varianti": {
@@ -181,7 +181,7 @@
   {
    "id": "trazioni",
    "nome": "Trazioni e tirate dall'alto",
-   "colore": "#2ED9A8",
+   "colore": "#0B6B4F",
    "idea": "Porta i gomiti verso il basso.",
    "base": "pull-up",
    "varianti": {
@@ -195,7 +195,7 @@
   {
    "id": "curl",
    "nome": "Curl (bicipiti)",
-   "colore": "#5BB4FF",
+   "colore": "#1A5BB8",
    "idea": "Piega il gomito, il braccio resta fermo.",
    "base": "barbell-curl",
    "varianti": {
@@ -209,7 +209,7 @@
   {
    "id": "tricipiti",
    "nome": "Tricipiti",
-   "colore": "#FF7B7B",
+   "colore": "#B3261E",
    "idea": "Distendi il gomito.",
    "base": "cable-pushdown",
    "varianti": {
@@ -222,7 +222,7 @@
   {
    "id": "alzate",
    "nome": "Alzate (spalle)",
-   "colore": "#FFA94D",
+   "colore": "#9A4A00",
    "idea": "Muovi il braccio lontano dal corpo con poco peso.",
    "base": "lateral-raise",
    "varianti": {
@@ -237,7 +237,7 @@
   {
    "id": "croci",
    "nome": "Croci (petto)",
-   "colore": "#FF7B7B",
+   "colore": "#B3261E",
    "idea": "Chiudi le braccia ad arco, gomiti quasi fermi.",
    "base": "dumbbell-fly",
    "varianti": {
@@ -250,7 +250,7 @@
   {
    "id": "leg-curl",
    "nome": "Leg Curl (femorali)",
-   "colore": "#FFA94D",
+   "colore": "#9A4A00",
    "idea": "Piega il ginocchio contro resistenza.",
    "base": "lying-leg-curl",
    "varianti": {
@@ -262,7 +262,7 @@
   {
    "id": "glutei",
    "nome": "Glutei",
-   "colore": "#2ED9A8",
+   "colore": "#0B6B4F",
    "idea": "Porta l'anca in estensione.",
    "base": "hip-thrust",
    "varianti": {
@@ -275,7 +275,7 @@
   {
    "id": "polpacci",
    "nome": "Polpacci",
-   "colore": "#5BB4FF",
+   "colore": "#1A5BB8",
    "idea": "Alza i talloni con tutto il range.",
    "base": "calf-raise",
    "varianti": {
