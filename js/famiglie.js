@@ -8,7 +8,7 @@ function vistaFamiglie() {
   return `<div class="riga"><a class="tasto" href="#/esercizi" aria-label="Torna a Esercizi">${ic('indietro')}</a><h1>Famiglie</h1></div>
     <p class="tenue">Addome: parti dalla base, poi guarda cosa cambia.</p>
     <div class="griglia">${FAM.famiglie.map(f => `<a class="es" style="--c:${f.colore};padding:14px" href="#/famiglia/${f.id}"><span class="corpo">
-      <strong>${esc(f.nome)}</strong><span class="tenue">${esc(f.idea)}</span><span class="tenue">Base: ${esc(PER_ID[f.base].nome)} · ${Object.keys(f.varianti).length} varianti</span></span></a>`).join('')}</div>`;
+      <strong>${esc(f.nome)}</strong><span class="tenue">${esc(f.idea)}</span><span class="tenue" style="display:block;margin-top:6px">Base: ${esc(PER_ID[f.base].nome)} · ${Object.keys(f.varianti).length} varianti</span></span></a>`).join('')}</div>`;
 }
 
 const rigaVariante = (id, testo) => `<div class="variante">${scheda(PER_ID[id])}<p class="cambia">${esc(testo)}</p></div>`;
