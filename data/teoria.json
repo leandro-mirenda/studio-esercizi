@@ -1,0 +1,818 @@
+{
+ "temi": {
+  "bio": {
+   "nome": "Biomeccanica",
+   "colore": "#FF9F7B",
+   "icona": "corpo"
+  },
+  "ene": {
+   "nome": "Sistemi energetici",
+   "colore": "#FFD43B",
+   "icona": "fulmine"
+  },
+  "pro": {
+   "nome": "Programmazione",
+   "colore": "#5BB4FF",
+   "icona": "lista"
+  },
+  "rec": {
+   "nome": "Recupero",
+   "colore": "#2ED9A8",
+   "icona": "luna"
+  }
+ },
+ "fonti": {
+  "pro": [
+   [
+    "ACSM: progressione nell'allenamento di forza",
+    "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+   ],
+   [
+    "Schoenfeld: volume settimanale e ipertrofia",
+    "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+   ]
+  ],
+  "rec": [
+   [
+    "ISSN: proteine ed esercizio",
+    "https://pubmed.ncbi.nlm.nih.gov/28642676/"
+   ],
+   [
+    "AASM: ore di sonno negli adulti",
+    "https://pubmed.ncbi.nlm.nih.gov/26039963/"
+   ]
+  ],
+  "ene": [
+   [
+    "Baker: sistemi energetici nello sforzo intenso",
+    "https://pubmed.ncbi.nlm.nih.gov/21188163/"
+   ]
+  ]
+ },
+ "lezioni": [
+  {
+   "id": "piani",
+   "tema": "bio",
+   "titolo": "Piani e assi",
+   "idea": "Ogni movimento avviene su un piano e ruota attorno a un asse.",
+   "blocchi": [
+    [
+     "Sagittale",
+     "Divide destra e sinistra. Movimenti avanti e indietro: squat, curl."
+    ],
+    [
+     "Frontale",
+     "Divide davanti e dietro. Movimenti di lato: alzate laterali."
+    ],
+    [
+     "Trasverso",
+     "Divide sopra e sotto. Rotazioni: torsioni del busto."
+    ]
+   ],
+   "esempio": "Il lateral lunge lavora soprattutto sul piano frontale.",
+   "ricorda": [
+    "Il piano è la \"lastra\" lungo cui ti muovi",
+    "L'asse è perpendicolare al piano",
+    "Allena tutti e tre i piani"
+   ],
+   "domande": [
+    {
+     "q": "Su quale piano avviene soprattutto lo squat?",
+     "giusta": "Sagittale",
+     "altre": [
+      "Frontale",
+      "Trasverso"
+     ]
+    },
+    {
+     "q": "La rotazione del busto è sul piano...",
+     "giusta": "Trasverso",
+     "altre": [
+      "Sagittale",
+      "Frontale"
+     ]
+    }
+   ],
+   "video": {
+    "id": "B1eG9DyYK9E",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "leve",
+   "tema": "bio",
+   "titolo": "Leve e momento",
+   "idea": "Il carico pesa di più quando è lontano dall'articolazione.",
+   "blocchi": [
+    [
+     "Momento",
+     "Forza × braccio di leva. È la \"fatica\" che ruota l'articolazione."
+    ],
+    [
+     "Braccio di leva",
+     "Distanza perpendicolare tra la linea della forza e il centro dell'articolazione."
+    ],
+    [
+     "Leve del corpo",
+     "Molte sono di terza classe: il muscolo tira vicino al fulcro. Perdi forza, guadagni velocità."
+    ]
+   ],
+   "esempio": "Nello stacco, con la barra lontana dalle gambe il momento sulla schiena aumenta.",
+   "ricorda": [
+    "Carico vicino = meno momento",
+    "Busto più inclinato = più lavoro per le anche",
+    "Busto più verticale = più lavoro per le ginocchia"
+   ],
+   "domande": [
+    {
+     "q": "Cosa succede se allontani il peso dall'articolazione?",
+     "giusta": "Il momento aumenta",
+     "altre": [
+      "Il momento diminuisce",
+      "Non cambia nulla"
+     ]
+    },
+    {
+     "q": "Il momento è...",
+     "giusta": "Forza × braccio di leva",
+     "altre": [
+      "Forza ÷ tempo",
+      "Massa × altezza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contrazioni",
+   "tema": "bio",
+   "titolo": "Tipi di contrazione",
+   "idea": "Il muscolo lavora mentre si accorcia, si allunga o resta fermo.",
+   "blocchi": [
+    [
+     "Concentrica",
+     "Il muscolo si accorcia producendo forza: salita del curl."
+    ],
+    [
+     "Eccentrica",
+     "Si allunga frenando: discesa del curl. Sopporta più forza e dà più indolenzimento."
+    ],
+    [
+     "Isometrica",
+     "La lunghezza del muscolo-tendine non cambia: plank."
+    ]
+   ],
+   "esempio": "In un tempo 3-1-1 scendi in 3 secondi, ti fermi 1, sali in 1.",
+   "ricorda": [
+    "Concentrica = accorcia",
+    "Eccentrica = frena",
+    "Isometrica = tiene"
+   ],
+   "domande": [
+    {
+     "q": "La discesa controllata dello squat è...",
+     "giusta": "Eccentrica",
+     "altre": [
+      "Concentrica",
+      "Isometrica"
+     ]
+    },
+    {
+     "q": "Il plank è un esempio di contrazione...",
+     "giusta": "Isometrica",
+     "altre": [
+      "Eccentrica",
+      "Concentrica"
+     ]
+    }
+   ],
+   "video": {
+    "id": "MFf9dSf7T_Q",
+    "canale": "Dr. Jacob Goodin"
+   }
+  },
+  {
+   "id": "forza-velocita",
+   "tema": "bio",
+   "titolo": "Forza e velocità",
+   "idea": "Più il carico è pesante, più lento è il movimento.",
+   "blocchi": [
+    [
+     "Curva forza-velocità",
+     "Forza alta con velocità bassa, e viceversa."
+    ],
+    [
+     "Potenza",
+     "Forza × velocità. È massima con carichi intermedi, diversi per ogni esercizio."
+    ],
+    [
+     "Lunghezza-tensione",
+     "Un muscolo produce forza in modo diverso a seconda di quanto è allungato."
+    ]
+   ],
+   "esempio": "Squat pesante allena la forza; box jump allena la velocità.",
+   "ricorda": [
+    "Allena sia forza sia velocità",
+    "La potenza chiede intenzione esplosiva",
+    "Il range di movimento conta"
+   ],
+   "domande": [
+    {
+     "q": "La potenza è...",
+     "giusta": "Forza × velocità",
+     "altre": [
+      "Forza × tempo",
+      "Carico ÷ ripetizioni"
+     ]
+    },
+    {
+     "q": "Con un carico vicino al massimo la velocità è...",
+     "giusta": "Bassa",
+     "altre": [
+      "Alta",
+      "Massima"
+     ]
+    }
+   ],
+   "video": {
+    "id": "WA-xBx7VbjQ",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "atp",
+   "tema": "ene",
+   "titolo": "ATP: la moneta",
+   "idea": "I muscoli usano ATP. Il corpo lo rigenera con tre sistemi.",
+   "blocchi": [
+    [
+     "ATP",
+     "La molecola che dà energia alla contrazione. Le scorte durano pochi secondi."
+    ],
+    [
+     "Tre sistemi",
+     "Fosfocreatina, glicolisi, ossidativo."
+    ],
+    [
+     "Lavorano insieme",
+     "Sono sempre attivi tutti: cambia quale pesa di più."
+    ]
+   ],
+   "esempio": "Anche in uno sprint di 10 secondi il sistema aerobico è acceso, ma conta poco.",
+   "ricorda": [
+    "Intensità e durata decidono il sistema principale",
+    "Non sono interruttori on/off",
+    "Più è intenso, meno può durare"
+   ],
+   "domande": [
+    {
+     "q": "I tre sistemi energetici...",
+     "giusta": "Lavorano insieme, in proporzioni diverse",
+     "altre": [
+      "Si accendono uno alla volta",
+      "Funzionano solo a riposo"
+     ]
+    },
+    {
+     "q": "Le scorte di ATP nel muscolo durano...",
+     "giusta": "Pochi secondi",
+     "altre": [
+      "Circa un'ora",
+      "Tutto il giorno"
+     ]
+    }
+   ],
+   "video": {
+    "id": "ld7NUAHGS7U",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "fosfocreatina",
+   "tema": "ene",
+   "titolo": "Sistema fosfocreatina",
+   "idea": "Energia immediata per sforzi brevi ed esplosivi.",
+   "blocchi": [
+    [
+     "Durata",
+     "Circa fino a 10 secondi al massimo."
+    ],
+    [
+     "Ossigeno",
+     "Non serve (anaerobico alattacido)."
+    ],
+    [
+     "Recupero",
+     "Le scorte si ricostituiscono in gran parte in 3-5 minuti."
+    ]
+   ],
+   "esempio": "Un singolo pesante, un salto, uno sprint di 50 m.",
+   "ricorda": [
+    "Molto potente, dura poco",
+    "Recuperi lunghi per forza e potenza",
+    "La creatina aumenta queste scorte"
+   ],
+   "domande": [
+    {
+     "q": "Quale sistema domina in un massimale?",
+     "giusta": "Fosfocreatina",
+     "altre": [
+      "Ossidativo",
+      "Glicolisi aerobica"
+     ]
+    },
+    {
+     "q": "Recupero tipico per ricostituire le scorte?",
+     "giusta": "3-5 minuti",
+     "altre": [
+      "10 secondi",
+      "24 ore"
+     ]
+    }
+   ],
+   "video": {
+    "id": "Kl2vsHGeabo",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "glicolisi",
+   "tema": "ene",
+   "titolo": "Glicolisi anaerobica",
+   "idea": "Usa glucosio e glicogeno per sforzi intensi di media durata.",
+   "blocchi": [
+    [
+     "Durata",
+     "Domina circa da 10 secondi a 2 minuti."
+    ],
+    [
+     "Lattato",
+     "Si produce ed è anche riutilizzato come combustibile. Non è la causa dell'indolenzimento del giorno dopo."
+    ],
+    [
+     "Sensazione",
+     "Bruciore e calo di potenza."
+    ]
+   ],
+   "esempio": "Un 400 m, una serie di 20 wall ball veloci.",
+   "ricorda": [
+    "Intensa ma limitata",
+    "Il lattato non è \"spazzatura\"",
+    "Si allena con intervalli"
+   ],
+   "domande": [
+    {
+     "q": "Il dolore del giorno dopo è causato dal lattato?",
+     "giusta": "No",
+     "altre": [
+      "Sì, sempre",
+      "Sì, solo nelle gambe"
+     ]
+    },
+    {
+     "q": "Uno sforzo massimale di 1 minuto usa soprattutto...",
+     "giusta": "Glicolisi anaerobica",
+     "altre": [
+      "Fosfocreatina",
+      "Solo grassi"
+     ]
+    }
+   ],
+   "video": {
+    "id": "3ns55s_olMs",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "aerobico",
+   "tema": "ene",
+   "titolo": "Sistema ossidativo",
+   "idea": "Produce molta energia, più lentamente, usando ossigeno.",
+   "blocchi": [
+    [
+     "Durata",
+     "Domina oltre i 2 minuti circa."
+    ],
+    [
+     "Carburanti",
+     "Carboidrati e grassi."
+    ],
+    [
+     "Hyrox",
+     "La gara dura spesso oltre un'ora: la base aerobica è decisiva."
+    ]
+   ],
+   "esempio": "Zona 2: corsa facile in cui riesci a parlare.",
+   "ricorda": [
+    "È la base di Hyrox e del recupero",
+    "Aiuta a recuperare tra le serie",
+    "Costruiscila con volume facile"
+   ],
+   "domande": [
+    {
+     "q": "Il test della conversazione indica...",
+     "giusta": "Intensità aerobica facile",
+     "altre": [
+      "Sforzo massimale",
+      "Lavoro di forza"
+     ]
+    },
+    {
+     "q": "Per una gara Hyrox conta soprattutto il sistema...",
+     "giusta": "Ossidativo",
+     "altre": [
+      "Fosfocreatina",
+      "Nessuno"
+     ]
+    }
+   ],
+   "video": {
+    "id": "xxDQODiV6jg",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "principi",
+   "tema": "pro",
+   "titolo": "I principi base",
+   "idea": "Il corpo si adatta allo stimolo che riceve.",
+   "blocchi": [
+    [
+     "Sovraccarico progressivo",
+     "Aumenta poco alla volta carico, ripetizioni, serie o difficoltà."
+    ],
+    [
+     "Specificità",
+     "Migliori in ciò che alleni."
+    ],
+    [
+     "Individualità e reversibilità",
+     "Ognuno risponde in modo diverso; se smetti, perdi gli adattamenti."
+    ]
+   ],
+   "esempio": "Settimana 1: 3×8 con 40 kg. Settimana 2: 3×9. Settimana 3: 3×8 con 42,5 kg.",
+   "ricorda": [
+    "Poco ma costante",
+    "Allena ciò che ti serve",
+    "Scrivi i carichi"
+   ],
+   "domande": [
+    {
+     "q": "Cos'è il sovraccarico progressivo?",
+     "giusta": "Aumentare gradualmente lo stimolo",
+     "altre": [
+      "Usare sempre il massimale",
+      "Cambiare esercizi ogni giorno"
+     ]
+    },
+    {
+     "q": "Il principio di specificità dice che...",
+     "giusta": "Migliori in ciò che alleni",
+     "altre": [
+      "Tutto allena tutto",
+      "Conta solo il sudore"
+     ]
+    }
+   ],
+   "video": {
+    "id": "HiJ1uLuTNxo",
+    "canale": "PictureFit"
+   }
+  },
+  {
+   "id": "carichi",
+   "tema": "pro",
+   "titolo": "Ripetizioni e carichi",
+   "idea": "L'obiettivo decide carico, ripetizioni e recupero.",
+   "blocchi": [
+    [
+     "Forza",
+     "Circa 85% del massimale o più, 6 ripetizioni o meno, recupero 2-5 minuti."
+    ],
+    [
+     "Ipertrofia",
+     "Circa 67-85%, 6-12 ripetizioni, recupero 1-3 minuti. Cresce anche con altri carichi se la serie è impegnativa."
+    ],
+    [
+     "Resistenza",
+     "Circa 67% o meno, 12 ripetizioni o più, recupero breve."
+    ]
+   ],
+   "esempio": "1RM = il carico massimo per una ripetizione corretta.",
+   "ricorda": [
+    "Sono zone indicative, si sovrappongono",
+    "La tecnica viene prima del carico",
+    "Sono i valori classici NSCA"
+   ],
+   "domande": [
+    {
+     "q": "Per la forza massima si usano...",
+     "giusta": "Carichi alti e poche ripetizioni",
+     "altre": [
+      "Carichi leggeri e 30 ripetizioni",
+      "Solo corpo libero"
+     ]
+    },
+    {
+     "q": "1RM significa...",
+     "giusta": "Massimo per una ripetizione",
+     "altre": [
+      "Una serie al minuto",
+      "Un recupero massimo"
+     ]
+    }
+   ],
+   "video": {
+    "id": "sEdyG01QKPI",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "volume",
+   "tema": "pro",
+   "titolo": "Volume, intensità, frequenza",
+   "idea": "Sono le tre manopole di un programma.",
+   "blocchi": [
+    [
+     "Volume",
+     "Quanto lavoro fai: per esempio serie allenanti per muscolo a settimana. Per l'ipertrofia spesso si parte da circa 10."
+    ],
+    [
+     "Intensità",
+     "Quanto è pesante o duro: % di 1RM, RPE, RIR."
+    ],
+    [
+     "RPE e RIR",
+     "RPE 8 ≈ 2 ripetizioni in riserva (RIR 2)."
+    ]
+   ],
+   "esempio": "Due volte a settimana per muscolo è un buon punto di partenza.",
+   "ricorda": [
+    "Alza una manopola per volta",
+    "Non serve arrivare sempre a cedimento",
+    "Più volume solo se recuperi"
+   ],
+   "domande": [
+    {
+     "q": "RIR 2 significa...",
+     "giusta": "Potevi fare ancora 2 ripetizioni",
+     "altre": [
+      "Hai fatto 2 serie",
+      "Recupero di 2 minuti"
+     ]
+    },
+    {
+     "q": "Il volume settimanale si conta spesso in...",
+     "giusta": "Serie per muscolo",
+     "altre": [
+      "Minuti di stretching",
+      "Chili di peso corporeo"
+     ]
+    }
+   ],
+   "video": {
+    "id": "7S0NjKYlJ7I",
+    "canale": "Jeff Nippard"
+   }
+  },
+  {
+   "id": "periodizzazione",
+   "tema": "pro",
+   "titolo": "Periodizzazione",
+   "idea": "Organizzi l'allenamento in blocchi per arrivare in forma.",
+   "blocchi": [
+    [
+     "Cicli",
+     "Macrociclo (mesi), mesociclo (settimane), microciclo (di solito una settimana)."
+    ],
+    [
+     "Modelli",
+     "Lineare: volume giù e intensità su nel tempo. Ondulata: variano spesso."
+    ],
+    [
+     "Scarico",
+     "Ogni tanto una settimana più leggera, spesso ogni 4-8 settimane."
+    ]
+   ],
+   "esempio": "Hyrox: prima base aerobica e forza, poi simulazioni, infine scarico pre gara.",
+   "ricorda": [
+    "Parti dall'obiettivo e vai a ritroso",
+    "Pianifica anche il recupero",
+    "Il piano si può cambiare"
+   ],
+   "domande": [
+    {
+     "q": "Un mesociclo dura di solito...",
+     "giusta": "Alcune settimane",
+     "altre": [
+      "Un giorno",
+      "Diversi anni"
+     ]
+    },
+    {
+     "q": "A cosa serve lo scarico?",
+     "giusta": "A recuperare e ridurre la fatica",
+     "altre": [
+      "A testare il massimale ogni giorno",
+      "A smettere di allenarsi"
+     ]
+    }
+   ],
+   "video": {
+    "id": "Y59UTh02Xts",
+    "canale": "The Movement System"
+   }
+  },
+  {
+   "id": "adattamento",
+   "tema": "rec",
+   "titolo": "Stress e adattamento",
+   "idea": "Migliori durante il recupero, non durante la serie.",
+   "blocchi": [
+    [
+     "Fatica e forma",
+     "L'allenamento crea entrambe. La fatica scende prima della forma."
+    ],
+    [
+     "Indolenzimento (DOMS)",
+     "Arriva spesso tra 24 e 72 ore, soprattutto con eccentrica o esercizi nuovi."
+    ],
+    [
+     "Non è un voto",
+     "Avere dolori non misura la qualità dell'allenamento."
+    ]
+   ],
+   "esempio": "Dopo un cambio di esercizi i DOMS aumentano, poi calano.",
+   "ricorda": [
+    "Stimolo + recupero = progresso",
+    "Se cala la prestazione per giorni, riposa",
+    "Dolore acuto o articolare: fermati"
+   ],
+   "domande": [
+    {
+     "q": "I DOMS compaiono di solito...",
+     "giusta": "Dopo 24-72 ore",
+     "altre": [
+      "Solo durante la serie",
+      "Dopo un mese"
+     ]
+    },
+    {
+     "q": "Più dolore vuol dire allenamento migliore?",
+     "giusta": "No",
+     "altre": [
+      "Sì, sempre",
+      "Sì, per le gambe"
+     ]
+    }
+   ],
+   "video": {
+    "id": "PUJpU6Ti5jU",
+    "canale": "PictureFit"
+   }
+  },
+  {
+   "id": "sonno",
+   "tema": "rec",
+   "titolo": "Sonno",
+   "idea": "È lo strumento di recupero più importante e gratuito.",
+   "blocchi": [
+    [
+     "Quanto",
+     "Per gli adulti almeno 7 ore a notte, spesso 7-9."
+    ],
+    [
+     "Perché",
+     "Aiuta forza, apprendimento motorio, umore e salute."
+    ],
+    [
+     "Come",
+     "Orari regolari, camera buia e fresca, meno schermi prima di dormire."
+    ]
+   ],
+   "esempio": "Studi la tecnica oggi: il sonno aiuta a fissarla.",
+   "ricorda": [
+    "Almeno 7 ore",
+    "Orari costanti",
+    "Attento alla caffeina la sera"
+   ],
+   "domande": [
+    {
+     "q": "Quante ore di sonno minime per un adulto?",
+     "giusta": "Almeno 7",
+     "altre": [
+      "4",
+      "12"
+     ]
+    },
+    {
+     "q": "Il sonno aiuta anche...",
+     "giusta": "L'apprendimento motorio",
+     "altre": [
+      "Solo il colore dei capelli",
+      "Niente"
+     ]
+    }
+   ],
+   "video": {
+    "id": "pUZvynhxYb4",
+    "canale": "Institute of Human Anatomy"
+   }
+  },
+  {
+   "id": "nutrizione",
+   "tema": "rec",
+   "titolo": "Nutrizione di base",
+   "idea": "Energia, proteine e liquidi sostengono il recupero.",
+   "blocchi": [
+    [
+     "Proteine",
+     "Per chi si allena: circa 1,4-2,0 g per kg al giorno (posizione ISSN)."
+    ],
+    [
+     "Carboidrati",
+     "Ricostituiscono il glicogeno: più alleni la resistenza, più servono."
+    ],
+    [
+     "Acqua",
+     "Bevi durante la giornata; con tanto sudore servono anche sali."
+    ]
+   ],
+   "esempio": "Persona di 70 kg: circa 100-140 g di proteine al giorno.",
+   "ricorda": [
+    "Prima il totale giornaliero",
+    "Gli integratori vengono dopo",
+    "Diete su misura spettano a professionisti abilitati"
+   ],
+   "domande": [
+    {
+     "q": "Proteine indicative per chi si allena?",
+     "giusta": "1,4-2,0 g/kg al giorno",
+     "altre": [
+      "0,2 g/kg",
+      "6 g/kg"
+     ]
+    },
+    {
+     "q": "I carboidrati ricostituiscono soprattutto...",
+     "giusta": "Il glicogeno",
+     "altre": [
+      "La fosfocreatina",
+      "Le ossa"
+     ]
+    }
+   ],
+   "video": {
+    "id": "BZBVpelfy5E",
+    "canale": "Global Triathlon Network"
+   }
+  },
+  {
+   "id": "recupero-attivo",
+   "tema": "rec",
+   "titolo": "Scarico e recupero attivo",
+   "idea": "Movimento leggero e carichi ridotti aiutano a smaltire la fatica.",
+   "blocchi": [
+    [
+     "Recupero attivo",
+     "Camminata, bici facile, mobilità."
+    ],
+    [
+     "Scarico",
+     "Riduci soprattutto il volume, tieni la tecnica."
+    ],
+    [
+     "Segnali",
+     "Sonno peggiore, voglia bassa, prestazioni in calo: controlla carico e stress."
+    ]
+   ],
+   "esempio": "Il giorno dopo un WOD duro: 30 minuti di bici tranquilla.",
+   "ricorda": [
+    "Facile vuol dire facile",
+    "Il riposo completo va bene",
+    "Segnali che durano: parla con un medico"
+   ],
+   "domande": [
+    {
+     "q": "Un recupero attivo tipico è...",
+     "giusta": "Bici facile o camminata",
+     "altre": [
+      "Un massimale",
+      "Uno sprint ripetuto"
+     ]
+    },
+    {
+     "q": "Nello scarico si riduce soprattutto...",
+     "giusta": "Il volume",
+     "altre": [
+      "Il sonno",
+      "L'acqua"
+     ]
+    }
+   ],
+   "video": {
+    "id": "LT_aBQatj5s",
+    "canale": "Jeff Nippard"
+   }
+  }
+ ]
+}

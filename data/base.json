@@ -1,0 +1,99 @@
+{
+ "categorie": [
+  {
+   "id": "sc",
+   "nome": "Strength & Conditioning",
+   "breve": "Strength",
+   "colore": "#FF7B7B",
+   "icona": "barbell"
+  },
+  {
+   "id": "fun",
+   "nome": "Allenamento funzionale",
+   "breve": "Funzionale",
+   "colore": "#FFA94D",
+   "icona": "kettle"
+  },
+  {
+   "id": "mob",
+   "nome": "Mobilità",
+   "breve": "Mobilità",
+   "colore": "#2ED9A8",
+   "icona": "ruota"
+  },
+  {
+   "id": "fle",
+   "nome": "Flessibilità",
+   "breve": "Flessibilità",
+   "colore": "#B99AFF",
+   "icona": "allunga"
+  },
+  {
+   "id": "cf",
+   "nome": "CrossFit",
+   "breve": "CrossFit",
+   "colore": "#5BB4FF",
+   "icona": "anelli"
+  },
+  {
+   "id": "hy",
+   "nome": "Hyrox",
+   "breve": "Hyrox",
+   "colore": "#FFD43B",
+   "icona": "corsa"
+  }
+ ],
+ "sottocategorie": {
+  "wl": "Weightlifting",
+  "gym": "Ginnastica",
+  "mono": "Monostrutturale"
+ },
+ "schemi": {
+  "squat": "Squat",
+  "hinge": "Hinge",
+  "spinta": "Spinta",
+  "tirata": "Tirata",
+  "trasporto": "Trasporto",
+  "rotazione": "Rotazione",
+  "locomozione": "Locomozione"
+ },
+ "livelli": {
+  "1": "Principiante",
+  "2": "Intermedio",
+  "3": "Avanzato"
+ },
+ "muscoli": {
+  "collo": "Collo",
+  "trapezio": "Trapezio e romboidi",
+  "deltoidi": "Deltoidi",
+  "cuffia": "Cuffia dei rotatori",
+  "pettorali": "Pettorali",
+  "dorsali": "Gran dorsale",
+  "bicipiti": "Bicipiti",
+  "tricipiti": "Tricipiti",
+  "avambracci": "Avambracci",
+  "addome": "Addome",
+  "obliqui": "Obliqui",
+  "lombari": "Lombari",
+  "flessori": "Flessori dell'anca",
+  "glutei": "Glutei",
+  "quadricipiti": "Quadricipiti",
+  "adduttori": "Adduttori",
+  "femorali": "Femorali",
+  "polpacci": "Polpacci",
+  "tibiali": "Tibiale anteriore"
+ },
+ "zone": {
+  "collo": "Collo",
+  "spalle": "Spalle",
+  "scapole": "Scapole",
+  "gomiti": "Gomiti, polsi e mani",
+  "petto": "Petto",
+  "toracica": "Schiena alta",
+  "lombare": "Zona lombare",
+  "anche": "Anche e glutei",
+  "cosce": "Cosce",
+  "ginocchia": "Ginocchia",
+  "caviglie": "Caviglie e piedi"
+ }
+}
