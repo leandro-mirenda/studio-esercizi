@@ -38,13 +38,17 @@ const DOMANDE_CARTA = [
   { q: 'Quali sono i muscoli principali?', r: e => `${figura(e.m1, e.m2, false, BASE.muscoli)}<p><b>${e.m1.map(m => esc(BASE.muscoli[m])).join(', ')}</b></p>` },
   { q: 'Quali sono i 3 punti chiave?', r: e => `<ul class="lista">${e.punti.map(p => `<li><span class="ok">${ic('ok')}</span><span>${esc(p)}</span></li>`).join('')}</ul>` },
   { q: 'Quali errori si fanno, e come si correggono?', r: e => `<ul class="lista">${e.errori.map(([a, b]) => `<li><span class="att">${ic('att')}</span><span><b>${esc(a)}</b><br><span class="ok">→ ${esc(b)}</span></span></li>`).join('')}</ul>` },
+  { q: 'Da quale base deriva, e cosa cambia?', soloFamiglia: true, r: e => { const f = famigliaDi(e.id); return `<p>Base: <b>${esc(PER_ID[f.base].nome)}</b></p><p>${esc(f.varianti[e.id])}</p>`; } },
   { q: 'Come si esegue, passo per passo?', r: e => `<ol class="passi">${e.passi.map(p => `<li>${esc(p)}</li>`).join('')}</ol>` }
 ];
 function avviaCarte() {
   const l = dellaCategoria();
   const scadute = mescola(l.filter(daRipassareOggi)).slice(0, CARTE_PER_GIRO);
   const nuove = mescola(l.filter(e => statoDi(e.id) === 'nuovo')).slice(0, CARTE_PER_GIRO - scadute.length);
-  const coda = [...scadute, ...nuove].map(e => ({ id: e.id, tipo: Math.floor(Math.random() * DOMANDE_CARTA.length) }));
+  const coda = [...scadute, ...nuove].map(e => {
+    const f = famigliaDi(e.id), tipi = DOMANDE_CARTA.map((d, i) => i).filter(i => !DOMANDE_CARTA[i].soloFamiglia || (f && f.base !== e.id));
+    return { id: e.id, tipo: tipi[Math.floor(Math.random() * tipi.length)] };
+  });
   carte = { coda, totale: coda.length, girata: false, voti: [0, 0, 0] };
 }
 function rispondiCarta(voto) {
@@ -94,12 +98,19 @@ function creaDomanda(e) {
     },
     () => ({ testo: `Come si chiama in inglese: "${e.it}"?`, giusta: e.nome, opzioni: scegli(e.nome, ES.filter(x => x.it !== e.it).map(x => x.nome)) })
   ];
-  // Se il nome italiano è uguale a quello inglese, quella domanda è inutile.
-  const validi = e.nome === e.it ? tipi.slice(0, 3) : tipi;
+  // Scarta le domande che per questo esercizio non hanno senso.
+  const validi = tipi.filter((t, i) => !(i === 1 && !e.schema.length) && !(i === 3 && e.nome === e.it));
   return { id: e.id, ...validi[Math.floor(Math.random() * validi.length)]() };
 }
-function avviaQuiz() {
-  quiz = { domande: mescola(dellaCategoria()).slice(0, CARTE_PER_GIRO).map(creaDomanda), i: 0, risposta: null, giuste: 0, sbagliate: [] };
+const MODI = {
+  cambia: { nome: 'Cosa cambia?', sotto: 'Varianti contro la base', domande: () => domandeCambia() },
+  cliente: { nome: 'Quale al cliente?', sotto: 'Casi da personal trainer', domande: () => domandeCliente() },
+  errore: { nome: "Trova l'errore", sotto: 'Scegli la correzione', domande: () => domandeErrore(dellaCategoria()) }
+};
+function avviaQuiz(modo) {
+  const domande = MODI[modo] ? mescola(MODI[modo].domande()).slice(0, CARTE_PER_GIRO)
+    : mescola(dellaCategoria()).slice(0, CARTE_PER_GIRO).map(creaDomanda);
+  quiz = { modo: MODI[modo] ? modo : '', domande, i: 0, risposta: null, giuste: 0, sbagliate: [] };
 }
 function rispondiQuiz(n) {
   if (quiz.risposta !== null) return;
@@ -113,8 +124,8 @@ function vistaQuiz() {
   const d = quiz.domande[quiz.i];
   if (!d) {
     return `${testata('Quiz')}<div class="carta" style="text-align:center"><h2 style="justify-content:center">${quiz.giuste} su ${quiz.domande.length}</h2>
-      <p class="tenue">Gli errori sono finiti in "Da ripassare".</p><button data-avvia="quiz" style="margin-top:12px">Nuovo quiz</button></div>
-      ${quiz.sbagliate.length ? `<h2>Da rivedere</h2>${griglia(quiz.sbagliate.map(i => PER_ID[i]), '')}` : ''}`;
+      <p class="tenue">Gli errori sono finiti in "Da ripassare".</p><button data-avvia="quiz" data-modo="${quiz.modo}" style="margin-top:12px">Nuovo quiz</button></div>
+      ${quiz.sbagliate.length ? `<h2>Da rivedere</h2>${griglia([...new Set(quiz.sbagliate)].map(i => PER_ID[i]), '')}` : ''}`;
   }
   const fatto = quiz.risposta !== null;
   return `${testata('Quiz')}<p class="tenue">Domanda ${quiz.i + 1} di ${quiz.domande.length}</p>
@@ -124,7 +135,7 @@ function vistaQuiz() {
       const segno = !fatto ? '' : o === d.giusta ? '✓ ' : n === quiz.risposta ? '✕ ' : '';
       return `<button class="opzione${cls}" data-risposta="${n}">${segno}${esc(o)}</button>`;
     }).join('')}
-    <div aria-live="polite">${fatto ? `<p class="${d.opzioni[quiz.risposta] === d.giusta ? 'ok' : 'att'}">${d.opzioni[quiz.risposta] === d.giusta ? 'Giusto!' : 'Non proprio: guarda la risposta verde.'}</p>
+    <div aria-live="polite">${fatto ? `<p class="${d.opzioni[quiz.risposta] === d.giusta ? 'ok' : 'att'}">${d.opzioni[quiz.risposta] === d.giusta ? 'Giusto!' : 'Non proprio: guarda la risposta verde.'}</p>${d.perche ? `<p class="carta">${esc(d.perche)}</p>` : ''}
       <div class="avvolgi"><button data-avanti>Avanti</button><a class="tasto" href="#/e/${d.id}">Apri la scheda</a></div>` : ''}</div>`;
 }
 
@@ -136,6 +147,8 @@ function vistaStudio() {
     <select data-studio-cat aria-label="Categoria da studiare"><option value="">Tutte le categorie</option>${BASE.categorie.map(c => `<option value="${c.id}"${c.id === categoriaStudio ? ' selected' : ''}>${esc(c.nome)}</option>`).join('')}</select>
     <div class="azioni"><button data-avvia="carte">${ic('carte')}<span>Flashcard<br><small>${l.filter(daRipassareOggi).length} da ripassare oggi</small></span></button>
       <button data-avvia="quiz">${ic('ok')}<span>Quiz<br><small>${Math.min(CARTE_PER_GIRO, l.length)} domande</small></span></button></div>
+    <h2>Quiz mirati</h2>
+    ${Object.entries(MODI).map(([k, m]) => `<button class="gruppo" data-avvia="quiz" data-modo="${k}"><span><b>${m.nome}</b><br><small class="tenue">${m.sotto}</small></span>${ic('ok')}</button>`).join('')}
     <a class="carta riga tra" href="#/teoria" style="margin-top:12px"><span class="riga">${ic('lista')}<span><b>Teoria</b><br><span class="tenue">Lezioni brevi con video</span></span></span><b>${Object.keys(io.lette).length}/${TEORIA.lezioni.length}</b></a>
     <h2>I tuoi gruppi</h2>
     ${Object.entries(STATI).map(([k, n]) => `<button class="gruppo" data-gruppo="${k}" aria-pressed="${k === statoScelto}"><span>${n}</span><b>${l.filter(e => statoDi(e.id) === k).length}</b></button>`).join('')}

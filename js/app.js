@@ -1,6 +1,6 @@
 'use strict';
 const CHIAVE = 'studio-pt';
-const FILE = ['forza', 'funzionale', 'mobilita', 'flessibilita', 'crossfit', 'hyrox'];
+const FILE = ['forza', 'funzionale', 'mobilita', 'flessibilita', 'crossfit', 'hyrox', 'palestra'];
 const STATI = { nuovo: 'Nuovo', ripassare: 'Da ripassare', imparato: 'Imparato' };
 let BASE, ES = [], PER_ID = {}, VIDEO = {};
 const filtri = { zona: '', testo: '', cat: '', muscolo: '', attr: '', liv: '', schema: '', pref: false };
@@ -123,6 +123,7 @@ function risultati() {
 function vistaEsercizi() {
   const attrezzi = [...new Set(ES.flatMap(e => e.attr))].sort().map(a => [a, a]);
   return `<h1>Esercizi</h1>
+    <a class="carta riga tra" href="#/famiglie" style="margin-bottom:12px"><span class="riga">${ic('lista')}<span><b>Famiglie</b><br><span class="tenue">Base e varianti (addome)</span></span></span><b>${FAM.famiglie.length}</b></a>
     <input class="cerca" type="search" placeholder="Cerca in inglese o italiano" aria-label="Cerca" value="${esc(filtri.testo)}">
     <div class="avvolgi">${BASE.categorie.map(c => `<button class="chip" style="--c:${c.colore}" data-cat="${c.id}" aria-pressed="${filtri.cat === c.id}">${ic(c.icona)}${esc(c.breve)}</button>`).join('')}
     <button data-pref aria-pressed="${filtri.pref}">${ic('cuore')} Preferiti</button></div>
@@ -157,6 +158,7 @@ function vistaScheda(e) {
       ${e.attr.map(a => `<span class="tag neutro">${esc(a)}</span>`).join('')}
       ${(e.zona || []).map(z => `<span class="tag neutro">${esc(BASE.zone[z])}</span>`).join('')}
       ${e.schema.map(s => `<span class="tag neutro">${esc(BASE.schemi[s])}</span>`).join('')}</div>
+    ${boxFamiglia(e)}
     <h2>Come sto?</h2><div class="avvolgi">${Object.entries(STATI).map(([k, n]) => `<button data-stato="${k}" data-id="${e.id}" aria-pressed="${statoDi(e.id) === k}">${n}</button>`).join('')}</div>
     <h2>${ic('corpo')}Muscoli</h2><div class="carta">${figura(e.m1, e.m2, false, BASE.muscoli)}
       <p><span class="pallino" style="background:#FF6B6B"></span><b>Principali:</b> ${muscoli(e.m1)}</p>
@@ -200,16 +202,16 @@ function disegna() {
   const [, sez = 'home', id] = location.hash.split('/');
   const e = sez === 'e' && Object.hasOwn(PER_ID, id) ? PER_ID[id] : null;
   if (e) { io.visti = [e.id, ...io.visti.filter(x => x !== e.id)].slice(0, 8); salva(); }
-  const viste = { home: vistaHome, esercizi: vistaEsercizi, corpo: vistaCorpo, studio: vistaStudio, carte: vistaCarte, quiz: vistaQuiz, allena: vistaAllena, sessione: vistaSessione, timer: vistaTimer, teoria: vistaTeoria, lezione: () => vistaLezione(id), impostazioni: vistaImpostazioni };
+  const viste = { home: vistaHome, esercizi: vistaEsercizi, corpo: vistaCorpo, studio: vistaStudio, carte: vistaCarte, quiz: vistaQuiz, allena: vistaAllena, sessione: vistaSessione, timer: vistaTimer, teoria: vistaTeoria, lezione: () => vistaLezione(id), impostazioni: vistaImpostazioni, famiglie: vistaFamiglie, famiglia: () => vistaFamiglia(id) };
   vista.innerHTML = e ? vistaScheda(e) : (viste[sez] || vistaHome)();
   document.getElementById('barra').innerHTML = SEZIONI.map(([k, n, i]) =>
-    `<a href="#/${k}"${(e ? 'esercizi' : ['carte', 'quiz', 'teoria', 'lezione'].includes(sez) ? 'studio' : sez === 'sessione' || sez === 'timer' ? 'allena' : sez) === k ? ' aria-current="page"' : ''}>${ic(i)}<span>${n}</span></a>`).join('');
+    `<a href="#/${k}"${(e || sez.startsWith('famigli') ? 'esercizi' : ['carte', 'quiz', 'teoria', 'lezione'].includes(sez) ? 'studio' : sez === 'sessione' || sez === 'timer' ? 'allena' : sez) === k ? ' aria-current="page"' : ''}>${ic(i)}<span>${n}</span></a>`).join('');
 }
 function cambia() {
   posizioni[attuale] = window.scrollY;
   attuale = location.hash;
   disegna();
-  window.scrollTo(0, /^#\/(e|carte|quiz|sessione|timer|lezione)/.test(location.hash) ? 0 : posizioni[attuale] || 0);
+  window.scrollTo(0, /^#\/(e|carte|quiz|sessione|timer|lezione|famiglia)/.test(location.hash) ? 0 : posizioni[attuale] || 0);
 }
 // Ridisegna la pagina restando nello stesso punto.
 function aggiorna() { const y = window.scrollY; disegna(); window.scrollTo(0, y); }
@@ -262,7 +264,7 @@ vista.addEventListener('click', ev => {
   else if (d.m) scegliMuscolo(d.m);
   else if (d.avvia) {
     if ('tutte' in d) categoriaStudio = '';
-    d.avvia === 'quiz' ? avviaQuiz() : avviaCarte();
+    d.avvia === 'quiz' ? avviaQuiz(d.modo) : avviaCarte();
     const meta = '#/' + d.avvia;
     location.hash === meta ? (disegna(), window.scrollTo(0, 0)) : (location.hash = meta);
   }
@@ -295,8 +297,8 @@ vista.addEventListener('change', ev => {
 (async function () {
   const leggi = async p => { const r = await fetch(p); if (!r.ok) throw new Error(p); return r.json(); };
   try {
-    const [base, video, teoria, ...gruppi] = await Promise.all([leggi('data/base.json'), leggi('data/video.json'), leggi('data/teoria.json'), ...FILE.map(f => leggi(`data/esercizi-${f}.json`))]);
-    BASE = base; VIDEO = video; TEORIA = teoria; ES = gruppi.flat();
+    const [base, video, teoria, famiglie, ...gruppi] = await Promise.all([leggi('data/base.json'), leggi('data/video.json'), leggi('data/teoria.json'), leggi('data/famiglie.json'), ...FILE.map(f => leggi(`data/esercizi-${f}.json`))]);
+    BASE = base; VIDEO = video; TEORIA = teoria; FAM = famiglie; ES = gruppi.flat();
     ES.forEach(e => { PER_ID[e.id] = e; });
   } catch (err) {
     vista.innerHTML = `<p class="vuoto">Non riesco a leggere i dati (${esc(err.message)}). Ricarica la pagina.</p>`;
