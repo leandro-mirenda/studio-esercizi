@@ -1078,5 +1078,55 @@
   "id": "9vYBWV5OeKg",
   "titolo": "How To Do A Rack Pull",
   "canale": "PureGym"
+ },
+ "dumbbell-bench-press": {
+  "id": "cZalRJCaw20",
+  "titolo": "How To Dumbbell Chest Press PROPERLY | Fix Your DB Bench Press",
+  "canale": "Colossus Fitness"
+ },
+ "close-grip-bench-press": {
+  "id": "nEF0bv2FW94",
+  "titolo": "How To: Close-Grip Barbell Bench Press",
+  "canale": "ScottHermanFitness"
+ },
+ "machine-chest-press": {
+  "id": "P8Hx90LdGH4",
+  "titolo": "How to Use the Chest Press Machine (Proper Form)",
+  "canale": "Colossus Fitness"
+ },
+ "dumbbell-shoulder-press": {
+  "id": "vlFGTI5JzjI",
+  "titolo": "How To PROPERLY Dumbbell Shoulder Press (LEARN FAST)",
+  "canale": "Colossus Fitness"
+ },
+ "machine-shoulder-press": {
+  "id": "GcY6TZxfS0k",
+  "titolo": "How To Use The Shoulder Press Machine",
+  "canale": "PureGym"
+ },
+ "seated-cable-row": {
+  "id": "lJoozxC0Rns",
+  "titolo": "How To Do A Seated Cable Row",
+  "canale": "PureGym"
+ },
+ "chest-supported-row": {
+  "id": "tZUYS7X50so",
+  "titolo": "Incline Dumbbell Row",
+  "canale": "Renaissance Periodization"
+ },
+ "t-bar-row": {
+  "id": "A0at3sCMsII",
+  "titolo": "How To PROPERLY T-Bar Row Safely (Grow Your Back With The Landmine T-Bar Row)",
+  "canale": "Colossus Fitness"
+ },
+ "assisted-pull-up": {
+  "id": "gx0RWT7WbmA",
+  "titolo": "How To PROPERLY Use The Assisted Pull Up Machine (DO MORE PULL UPS)",
+  "canale": "Colossus Fitness"
+ },
+ "lat-pulldown": {
+  "id": "ZxgD_89klTQ",
+  "titolo": "How to PROPERLY Lat Pulldown | FIX YOUR LAT PULLDOWN NOW! (Updated)",
+  "canale": "Colossus Fitness"
  }
 }

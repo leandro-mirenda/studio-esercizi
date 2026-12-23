@@ -134,6 +134,63 @@
     "sandbag-lunges": "Sacco sulle spalle: stazione Hyrox.",
     "pistol-squat": "Squat completo su una gamba: il più difficile."
    }
+  },
+  {
+   "id": "panca",
+   "nome": "Panca e spinte avanti",
+   "colore": "#FF7B7B",
+   "idea": "Spingi il peso lontano dal petto.",
+   "base": "bench-press",
+   "varianti": {
+    "incline-bench-press": "Panca inclinata: più parte alta del petto.",
+    "dumbbell-bench-press": "Due manubri: ogni braccio lavora da solo.",
+    "close-grip-bench-press": "Presa stretta: più tricipiti.",
+    "machine-chest-press": "Percorso guidato dalla macchina.",
+    "push-up": "Corpo libero: spingi via il pavimento.",
+    "dip": "Alle parallele, spingi verso il basso."
+   }
+  },
+  {
+   "id": "sopra-testa",
+   "nome": "Spinta sopra la testa",
+   "colore": "#FFA94D",
+   "idea": "Spingi in alto con il busto fermo.",
+   "base": "overhead-press",
+   "varianti": {
+    "dumbbell-shoulder-press": "Due manubri, di solito da seduto.",
+    "machine-shoulder-press": "Percorso guidato e schiena appoggiata.",
+    "push-press": "Aiuti la spinta con le gambe.",
+    "landmine-press": "Spinta inclinata, spesso più comoda per la spalla.",
+    "handstand-push-up": "In verticale sulle mani: avanzato."
+   }
+  },
+  {
+   "id": "rematore",
+   "nome": "Rematore",
+   "colore": "#5BB4FF",
+   "idea": "Tira il peso verso il busto.",
+   "base": "bent-over-row",
+   "varianti": {
+    "dumbbell-row": "Un braccio alla volta, con appoggio.",
+    "seated-cable-row": "Da seduto, al cavo.",
+    "chest-supported-row": "Petto appoggiato: la schiena riposa.",
+    "t-bar-row": "Barra ancorata a un'estremità.",
+    "ring-row": "Corpo libero agli anelli."
+   }
+  },
+  {
+   "id": "trazioni",
+   "nome": "Trazioni e tirate dall'alto",
+   "colore": "#2ED9A8",
+   "idea": "Porta i gomiti verso il basso.",
+   "base": "pull-up",
+   "varianti": {
+    "chin-up": "Palmi verso di te: più bicipiti.",
+    "assisted-pull-up": "Elastico o macchina tolgono parte del peso.",
+    "lat-pulldown": "Resti seduto e tiri giù la barra.",
+    "chest-to-bar": "Il petto tocca la sbarra.",
+    "kipping-pull-up": "Usi lo slancio del corpo."
+   }
   }
  ],
  "casi": [
@@ -346,6 +403,96 @@
     "leg-press"
    ],
    "perche": "Il passo è di lato."
+  },
+  {
+   "q": "Principiante che vuole imparare a spingere in avanti con un percorso guidato.",
+   "giusta": "machine-chest-press",
+   "altre": [
+    "bench-press",
+    "dip",
+    "close-grip-bench-press"
+   ],
+   "perche": "La macchina guida il movimento."
+  },
+  {
+   "q": "Cliente con un braccio più debole dell'altro in panca.",
+   "giusta": "dumbbell-bench-press",
+   "altre": [
+    "machine-chest-press",
+    "close-grip-bench-press",
+    "dip"
+   ],
+   "perche": "Ogni braccio lavora da solo."
+  },
+  {
+   "q": "Cliente che vuole più tricipiti restando sulla panca.",
+   "giusta": "close-grip-bench-press",
+   "altre": [
+    "incline-bench-press",
+    "dumbbell-bench-press",
+    "bench-press"
+   ],
+   "perche": "La presa stretta sposta il lavoro sui tricipiti."
+  },
+  {
+   "q": "Cliente a cui dà fastidio spingere dritto sopra la testa: cosa provi?",
+   "giusta": "landmine-press",
+   "altre": [
+    "handstand-push-up",
+    "overhead-press",
+    "push-press"
+   ],
+   "perche": "La traiettoria inclinata è spesso più comoda. Se il dolore resta, serve un professionista sanitario."
+  },
+  {
+   "q": "Vuoi muovere sopra la testa più carico usando le gambe.",
+   "giusta": "push-press",
+   "altre": [
+    "dumbbell-shoulder-press",
+    "machine-shoulder-press",
+    "landmine-press"
+   ],
+   "perche": "La spinta delle gambe aiuta."
+  },
+  {
+   "q": "Cliente con la zona lombare stanca: quale rematore?",
+   "giusta": "chest-supported-row",
+   "altre": [
+    "bent-over-row",
+    "t-bar-row",
+    "ring-row"
+   ],
+   "perche": "Il petto appoggiato scarica la schiena."
+  },
+  {
+   "q": "Cliente che non riesce ancora a fare una trazione, e vuole imparare quel gesto.",
+   "giusta": "assisted-pull-up",
+   "altre": [
+    "chest-to-bar",
+    "kipping-pull-up",
+    "chin-up"
+   ],
+   "perche": "Stesso gesto, con meno peso."
+  },
+  {
+   "q": "Vuoi allenare il dorso con un carico regolabile, da seduto, tirando dall'alto.",
+   "giusta": "lat-pulldown",
+   "altre": [
+    "seated-cable-row",
+    "t-bar-row",
+    "pull-up"
+   ],
+   "perche": "Scegli il peso alla pila."
+  },
+  {
+   "q": "Palestra senza pesi, solo anelli: quale tirata orizzontale?",
+   "giusta": "ring-row",
+   "altre": [
+    "seated-cable-row",
+    "t-bar-row",
+    "dumbbell-row"
+   ],
+   "perche": "Regoli la difficoltà con l'inclinazione."
   }
  ]
 }
