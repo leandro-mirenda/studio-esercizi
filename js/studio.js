@@ -39,6 +39,7 @@ const DOMANDE_CARTA = [
   { q: 'Quali sono i 3 punti chiave?', r: e => `<ul class="lista">${e.punti.map(p => `<li><span class="ok">${ic('ok')}</span><span>${esc(p)}</span></li>`).join('')}</ul>` },
   { q: 'Quali errori si fanno, e come si correggono?', r: e => `<ul class="lista">${e.errori.map(([a, b]) => `<li><span class="att">${ic('att')}</span><span><b>${esc(a)}</b><br><span class="ok">→ ${esc(b)}</span></span></li>`).join('')}</ul>` },
   { q: 'Da quale base deriva, e cosa cambia?', soloFamiglia: true, r: e => { const f = famigliaDi(e.id); return `<p>Base: <b>${esc(PER_ID[f.base].nome)}</b></p><p>${esc(f.varianti[e.id])}</p>`; } },
+  { q: 'Approfondimento: quali sono le differenze?', soloTecnica: true, r: e => e.tecnica.scelte.map(s => `<p><b>${esc(s.nome)}</b></p><ul class="lista">${s.punti.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`).join('') },
   { q: 'Come si esegue, passo per passo?', r: e => `<ol class="passi">${e.passi.map(p => `<li>${esc(p)}</li>`).join('')}</ol>` }
 ];
 function avviaCarte() {
@@ -46,7 +47,7 @@ function avviaCarte() {
   const scadute = mescola(l.filter(daRipassareOggi)).slice(0, CARTE_PER_GIRO);
   const nuove = mescola(l.filter(e => statoDi(e.id) === 'nuovo')).slice(0, CARTE_PER_GIRO - scadute.length);
   const coda = [...scadute, ...nuove].map(e => {
-    const f = famigliaDi(e.id), tipi = DOMANDE_CARTA.map((d, i) => i).filter(i => !DOMANDE_CARTA[i].soloFamiglia || (f && f.base !== e.id));
+    const f = famigliaDi(e.id), tipi = DOMANDE_CARTA.map((d, i) => i).filter(i => (!DOMANDE_CARTA[i].soloFamiglia || (f && f.base !== e.id)) && (!DOMANDE_CARTA[i].soloTecnica || e.tecnica));
     return { id: e.id, tipo: tipi[Math.floor(Math.random() * tipi.length)] };
   });
   carte = { coda, totale: coda.length, girata: false, voti: [0, 0, 0] };
@@ -105,6 +106,7 @@ function creaDomanda(e) {
 const MODI = {
   cambia: { nome: 'Cosa cambia?', sotto: 'Varianti contro la base', domande: () => domandeCambia() },
   cliente: { nome: 'Quale al cliente?', sotto: 'Casi da personal trainer', domande: () => domandeCliente() },
+  tecnica: { nome: 'Approfondimento', sotto: 'Dettagli tecnici', domande: () => domandeTecnica(dellaCategoria()) },
   errore: { nome: "Trova l'errore", sotto: 'Scegli la correzione', domande: () => domandeErrore(dellaCategoria()) }
 };
 function avviaQuiz(modo) {
@@ -122,6 +124,7 @@ function rispondiQuiz(n) {
 function vistaQuiz() {
   if (!quiz) return `${testata('Quiz')}<div class="carta">Parti dalla pagina Studio.</div>`;
   const d = quiz.domande[quiz.i];
+  if (!quiz.domande.length) return `${testata('Quiz')}<div class="carta">Nessuna domanda in questa categoria. Scegli "Tutte le categorie" in Studio.</div>`;
   if (!d) {
     return `${testata('Quiz')}<div class="carta" style="text-align:center"><h2 style="justify-content:center">${quiz.giuste} su ${quiz.domande.length}</h2>
       <p class="tenue">Gli errori sono finiti in "Da ripassare".</p><button data-avvia="quiz" data-modo="${quiz.modo}" style="margin-top:12px">Nuovo quiz</button></div>

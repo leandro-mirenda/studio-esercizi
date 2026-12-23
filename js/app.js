@@ -139,6 +139,15 @@ function collegato(valore, icona, etichetta) {
   const corpo = `<span class="riga">${ic(icona)}<span><span class="tenue">${etichetta}</span><br>${esc(e ? e.nome : valore)}</span></span>`;
   return e ? `<a class="carta" href="#/e/${e.id}" style="display:block;border:1px solid ${colore(e)}">${corpo}</a>` : `<div class="carta">${corpo}</div>`;
 }
+// Approfondimento tecnico: solo negli esercizi che hanno il campo "tecnica".
+function boxTecnica(e) {
+  const t = e.tecnica;
+  if (!t) return '';
+  return `<h2>${ic('lista')}Approfondimento: ${esc(t.titolo)}</h2><p class="tenue">${esc(t.intro)}</p>
+    <div class="confronto">${t.scelte.map(s => `<div class="carta"><p><b>${esc(s.nome)}</b></p><ul class="lista">${s.punti.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')}</div>
+    <div class="carta idea"><p>${esc(t.nota)}</p></div>
+    ${t.fonti.map(([n, u]) => `<a class="tenue" style="display:block;text-decoration:underline" target="_blank" rel="noopener" href="${esc(u)}">${esc(n)}</a>`).join('')}`;
+}
 function vistaScheda(e) {
   const v = VIDEO[e.id];
   const video = v ? `<div class="video" data-video="${esc(v.id)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg" alt="">
@@ -164,6 +173,7 @@ function vistaScheda(e) {
       <p><span class="pallino" style="background:#E0453A"></span><b>Principali:</b> ${muscoli(e.m1)}</p>
       <p><span class="pallino" style="background:#F2B705"></span><b>Secondari:</b> ${muscoli(e.m2)}</p></div>
     <h2>${ic('lista')}Passo per passo</h2><ol class="passi">${e.passi.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
+    ${boxTecnica(e)}
     <h2>${ic('ok')}3 punti chiave</h2><div class="carta"><ul class="lista">${e.punti.map(p => punto('ok', 'ok', esc(p))).join('')}</ul></div>
     <h2>${ic('att')}3 errori comuni</h2><div class="carta"><ul class="lista">${e.errori.map(([er, c]) => punto('att', 'att', `<b>${esc(er)}</b><br><span class="ok">→ ${esc(c)}</span>`)).join('')}</ul></div>
     <h2>Più facile e più difficile</h2><div class="griglia">${collegato(e.facile, 'giu', 'Più facile')}${collegato(e.difficile, 'su', 'Più difficile')}</div>

@@ -49,6 +49,9 @@ function domandeCliente() {
     return { id: c.giusta, testo: c.q, giusta, perche: c.perche, opzioni: quattro(giusta, c.altre.map(i => PER_ID[i].nome)) };
   });
 }
+function domandeTecnica(lista) {
+  return lista.filter(e => e.tecnica).flatMap(e => e.tecnica.domande.map(d => ({ id: e.id, testo: d.q, giusta: d.giusta, perche: d.perche, opzioni: mescola([d.giusta, ...d.altre]) })));
+}
 function domandeErrore(lista) {
   const correzioni = lista.flatMap(e => e.errori.map(x => x[1]));
   return lista.map(e => {
