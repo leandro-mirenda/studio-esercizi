@@ -1,0 +1,209 @@
+{
+ "famiglie": [
+  {
+   "id": "crunch",
+   "nome": "Crunch",
+   "colore": "#5BB4FF",
+   "idea": "Arrotoli il busto: si staccano le scapole, non le anche.",
+   "base": "crunch",
+   "varianti": {
+    "decline-crunch": "Testa più in basso dei piedi: più difficile.",
+    "machine-crunch": "Seduto, con il peso regolabile.",
+    "cable-crunch": "In ginocchio, il cavo tira dall'alto.",
+    "swiss-ball-crunch": "Sulla palla: più allungamento e instabilità.",
+    "bicycle-crunch": "Aggiunge rotazione e gambe alternate."
+   }
+  },
+  {
+   "id": "sit-up",
+   "nome": "Sit-up",
+   "colore": "#FFA94D",
+   "idea": "Sali fino a seduto: lavorano anche i flessori dell'anca.",
+   "base": "floor-sit-up",
+   "varianti": {
+    "decline-sit-up": "Su panca inclinata, piedi bloccati: più carico.",
+    "sit-up": "Cuscino sotto la schiena: parti più allungato.",
+    "jackknife-sit-up": "Salgono insieme busto e gambe."
+   }
+  },
+  {
+   "id": "gambe",
+   "nome": "Gambe e bacino",
+   "colore": "#2ED9A8",
+   "idea": "Muovi il bacino verso il petto, non il contrario.",
+   "base": "reverse-crunch",
+   "varianti": {
+    "leg-lowering": "Le gambe scendono e la schiena resta ferma.",
+    "captains-chair-knee-raise": "In appoggio sugli avambracci, in verticale.",
+    "hanging-knee-raise": "Appeso alla sbarra: serve anche la presa.",
+    "toes-to-bar": "Piedi fino alla sbarra: la più difficile."
+   }
+  },
+  {
+   "id": "plank",
+   "nome": "Plank e anti-estensione",
+   "colore": "#FFD43B",
+   "idea": "Il busto resiste: la zona lombare non si inarca.",
+   "base": "plank",
+   "varianti": {
+    "dead-bug": "Supino, muovi braccia e gambe opposte.",
+    "ab-wheel-rollout": "La leva si allunga mentre rotoli.",
+    "swiss-ball-rollout": "Come la rotella, ma più facile.",
+    "hollow-flutter-kicks": "Supino, gambe sollevate che si muovono.",
+    "mountain-climbers": "Plank alto con le gambe in corsa.",
+    "bear-crawl": "Plank a quattro zampe che cammina."
+   }
+  },
+  {
+   "id": "lato",
+   "nome": "Lato del busto",
+   "colore": "#B99AFF",
+   "idea": "Obliqui e fianco: tieni o pieghi di lato.",
+   "base": "side-plank",
+   "varianti": {
+    "side-plank-abduction": "Alzi la gamba: lavorano di più i glutei.",
+    "copenhagen-plank": "Gamba sopra sulla panca: lavorano gli adduttori.",
+    "dumbbell-side-bend": "In piedi, ti pieghi e risali con un peso.",
+    "roman-chair-side-bend": "Busto sospeso di lato: range più ampio.",
+    "suitcase-carry": "Cammini con un peso da un lato."
+   }
+  },
+  {
+   "id": "rotazione",
+   "nome": "Rotazione e anti-rotazione",
+   "colore": "#FF7B7B",
+   "idea": "Il busto crea la rotazione, oppure la blocca.",
+   "base": "pallof-press",
+   "varianti": {
+    "russian-twist": "Seduto, ruoti il torace da un lato all'altro.",
+    "cable-chop": "Ruoti tirando dall'alto verso il basso.",
+    "cable-lift": "Ruoti tirando dal basso verso l'alto.",
+    "landmine-twist": "Il bilanciere disegna un arco.",
+    "rotational-throw": "Rotazione veloce con lancio: potenza.",
+    "windmill": "Peso sopra la testa, pieghi dall'anca."
+   }
+  }
+ ],
+ "casi": [
+  {
+   "q": "Principiante che non ha mai allenato l'addome: cosa insegni per primo?",
+   "giusta": "dead-bug",
+   "altre": [
+    "ab-wheel-rollout",
+    "jackknife-sit-up",
+    "toes-to-bar"
+   ],
+   "perche": "Schiena appoggiata, facile da controllare."
+  },
+  {
+   "q": "Cliente che tira sempre il collo nel crunch e vuole un movimento guidato.",
+   "giusta": "machine-crunch",
+   "altre": [
+    "bicycle-crunch",
+    "decline-sit-up",
+    "russian-twist"
+   ],
+   "perche": "La macchina guida il percorso e il carico."
+  },
+  {
+   "q": "Cliente che vuole aumentare il carico poco alla volta, in flessione.",
+   "giusta": "cable-crunch",
+   "altre": [
+    "plank",
+    "mountain-climbers",
+    "bear-crawl"
+   ],
+   "perche": "Al cavo aggiungi peso in piccoli passi."
+  },
+  {
+   "q": "Vuoi insegnare a resistere alla rotazione, con basso impatto sulla schiena.",
+   "giusta": "pallof-press",
+   "altre": [
+    "russian-twist",
+    "landmine-twist",
+    "rotational-throw"
+   ],
+   "perche": "Il busto resta fermo contro il cavo."
+  },
+  {
+   "q": "Atleta di uno sport di lancio: serve potenza in rotazione.",
+   "giusta": "rotational-throw",
+   "altre": [
+    "dumbbell-side-bend",
+    "plank",
+    "leg-lowering"
+   ],
+   "perche": "Movimento veloce, poche ripetizioni."
+  },
+  {
+   "q": "Calciatore: vuoi lavorare gli adduttori insieme al fianco.",
+   "giusta": "copenhagen-plank",
+   "altre": [
+    "swiss-ball-crunch",
+    "reverse-crunch",
+    "cable-lift"
+   ],
+   "perche": "La gamba in appoggio carica gli adduttori."
+  },
+  {
+   "q": "Cliente che non riesce ancora a fare il plank laterale con gambe tese.",
+   "giusta": "side-plank",
+   "altre": [
+    "side-plank-abduction",
+    "copenhagen-plank",
+    "windmill"
+   ],
+   "perche": "Parti dal side plank con ginocchia a terra."
+  },
+  {
+   "q": "Vuoi allenare il fianco mentre il cliente cammina.",
+   "giusta": "suitcase-carry",
+   "altre": [
+    "roman-chair-side-bend",
+    "dumbbell-side-bend",
+    "side-plank-abduction"
+   ],
+   "perche": "Un peso solo: il busto resiste all'inclinazione."
+  },
+  {
+   "q": "Cliente non ancora pronto per la rotella (ab wheel).",
+   "giusta": "swiss-ball-rollout",
+   "altre": [
+    "toes-to-bar",
+    "jackknife-sit-up",
+    "hollow-flutter-kicks"
+   ],
+   "perche": "Stessa idea, leva più corta."
+  },
+  {
+   "q": "Cliente con presa debole che vuole alzare le ginocchia in verticale.",
+   "giusta": "captains-chair-knee-raise",
+   "altre": [
+    "hanging-knee-raise",
+    "toes-to-bar",
+    "ab-wheel-rollout"
+   ],
+   "perche": "Si appoggia sugli avambracci."
+  },
+  {
+   "q": "Circuito di condizionamento senza attrezzi.",
+   "giusta": "mountain-climbers",
+   "altre": [
+    "machine-crunch",
+    "cable-chop",
+    "landmine-twist"
+   ],
+   "perche": "Alza il battito e tiene il plank."
+  },
+  {
+   "q": "Primo passo per imparare a muovere il bacino, a terra.",
+   "giusta": "reverse-crunch",
+   "altre": [
+    "toes-to-bar",
+    "decline-crunch",
+    "windmill"
+   ],
+   "perche": "Impari ad arrotolare il bacino senza sbarra."
+  }
+ ]
+}

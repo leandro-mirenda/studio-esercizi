@@ -41,6 +41,13 @@
    "breve": "Hyrox",
    "colore": "#FFD43B",
    "icona": "corsa"
+  },
+  {
+   "id": "pal",
+   "nome": "Palestra",
+   "breve": "Palestra",
+   "colore": "#FF8AC2",
+   "icona": "barbell"
   }
  ],
  "sottocategorie": {
