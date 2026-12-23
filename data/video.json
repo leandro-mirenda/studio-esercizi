@@ -1023,5 +1023,60 @@
   "id": "FRzQXeN1hro",
   "titolo": "Decline Crunch - Abs Exercise",
   "canale": "MyTraining App"
+ },
+ "box-squat": {
+  "id": "rMEPHwNhQfo",
+  "titolo": "Box Squat Movement Demo",
+  "canale": "The Active Life"
+ },
+ "pause-squat": {
+  "id": "3MVukmMF8jA",
+  "titolo": "Squats: Pause vs Bounce",
+  "canale": "Catalyst Athletics"
+ },
+ "smith-squat": {
+  "id": "qPWXdq7idrI",
+  "titolo": "How to Use the Smith Machine",
+  "canale": "LIVESTRONG"
+ },
+ "hack-squat": {
+  "id": "scs5XcsZuc8",
+  "titolo": "How To Do Hack Squats On The Hack Squat Machine",
+  "canale": "PureGym"
+ },
+ "leg-press": {
+  "id": "K5n2vg3oZa4",
+  "titolo": "How to PROPERLY Leg Press (FIX YOUR FORM NOW)",
+  "canale": "Colossus Fitness"
+ },
+ "split-squat": {
+  "id": "muWqFT_r-3w",
+  "titolo": "Best Split Squat Form Tips For Quad & Glute Muscle Activation",
+  "canale": "E3 Rehab"
+ },
+ "forward-lunge": {
+  "id": "g8-Ge9S0aUw",
+  "titolo": "How To Do A Forward Lunge",
+  "canale": "PureGym"
+ },
+ "trap-bar-deadlift": {
+  "id": "TU2xZ7s4jus",
+  "titolo": "The Trap Bar Deadlift",
+  "canale": "Alan Thrall (Untamed Strength)"
+ },
+ "kettlebell-deadlift": {
+  "id": "l6gDwf3xC6s",
+  "titolo": "Kettlebell Deadlift | Exercise Tutorial",
+  "canale": "Onnit"
+ },
+ "stiff-leg-deadlift": {
+  "id": "1uDiW5--rAE",
+  "titolo": "How To: Barbell Stiff-Leg Deadlift",
+  "canale": "ScottHermanFitness"
+ },
+ "rack-pull": {
+  "id": "9vYBWV5OeKg",
+  "titolo": "How To Do A Rack Pull",
+  "canale": "PureGym"
  }
 }

@@ -82,6 +82,58 @@
     "rotational-throw": "Rotazione veloce con lancio: potenza.",
     "windmill": "Peso sopra la testa, pieghi dall'anca."
    }
+  },
+  {
+   "id": "squat",
+   "nome": "Squat",
+   "colore": "#FF7B7B",
+   "idea": "Piega anche e ginocchia insieme, poi risali.",
+   "base": "back-squat",
+   "varianti": {
+    "air-squat": "Senza peso: si impara da qui.",
+    "goblet-squat": "Un peso tenuto al petto.",
+    "front-squat": "Bilanciere davanti: busto più dritto.",
+    "overhead-squat": "Bilanciere sopra la testa, a braccia tese.",
+    "box-squat": "Vai indietro e tocchi un box.",
+    "pause-squat": "Ti fermi in basso, senza rimbalzo.",
+    "smith-squat": "Il bilanciere scorre su un binario.",
+    "hack-squat": "Macchina inclinata, schiena appoggiata.",
+    "leg-press": "Parente dello squat: spingi la pedana da seduto."
+   }
+  },
+  {
+   "id": "stacco",
+   "nome": "Stacco",
+   "colore": "#FFA94D",
+   "idea": "Il movimento parte dalle anche, con la schiena neutra.",
+   "base": "deadlift",
+   "varianti": {
+    "sumo-deadlift": "Piedi larghi, mani all'interno delle gambe.",
+    "romanian-deadlift": "Parti dall'alto, ginocchia morbide.",
+    "single-leg-rdl": "Su una gamba sola.",
+    "good-morning": "Il peso è sulla schiena, non in mano.",
+    "trap-bar-deadlift": "Sei dentro la barra, maniglie ai lati.",
+    "kettlebell-deadlift": "Un peso tra i piedi: il più semplice.",
+    "rack-pull": "Parti più in alto, dai supporti.",
+    "stiff-leg-deadlift": "Gambe quasi tese: più femorali."
+   }
+  },
+  {
+   "id": "affondi",
+   "nome": "Affondi e una gamba",
+   "colore": "#2ED9A8",
+   "idea": "Una gamba lavora più dell'altra: forza ed equilibrio.",
+   "base": "split-squat",
+   "varianti": {
+    "forward-lunge": "Passo avanti: devi frenare.",
+    "reverse-lunge": "Passo indietro: più facile da controllare.",
+    "walking-lunge": "Cammini in avanti.",
+    "lateral-lunge": "Passo di lato.",
+    "bulgarian-split-squat": "Piede dietro appoggiato sulla panca.",
+    "step-up": "Sali su un box.",
+    "sandbag-lunges": "Sacco sulle spalle: stazione Hyrox.",
+    "pistol-squat": "Squat completo su una gamba: il più difficile."
+   }
   }
  ],
  "casi": [
@@ -204,6 +256,96 @@
     "windmill"
    ],
    "perche": "Impari ad arrotolare il bacino senza sbarra."
+  },
+  {
+   "q": "Principiante assoluto: quale squat insegni per primo?",
+   "giusta": "air-squat",
+   "altre": [
+    "overhead-squat",
+    "pause-squat",
+    "pistol-squat"
+   ],
+   "perche": "Senza carico impara il movimento."
+  },
+  {
+   "q": "Cliente che cade in avanti nello squat: quale variante con peso lo aiuta a stare dritto?",
+   "giusta": "goblet-squat",
+   "altre": [
+    "good-morning",
+    "box-squat",
+    "rack-pull"
+   ],
+   "perche": "Il peso davanti fa da contrappeso."
+  },
+  {
+   "q": "Vuoi insegnare a portare il bacino indietro, con un riferimento di profondità.",
+   "giusta": "box-squat",
+   "altre": [
+    "hack-squat",
+    "front-squat",
+    "walking-lunge"
+   ],
+   "perche": "Il box dice dove arrivare."
+  },
+  {
+   "q": "Cliente che rimbalza in basso: vuoi controllo nella buca.",
+   "giusta": "pause-squat",
+   "altre": [
+    "smith-squat",
+    "leg-press",
+    "step-up"
+   ],
+   "perche": "Il fermo toglie il rimbalzo."
+  },
+  {
+   "q": "Principiante: primo esercizio per imparare a muovere le anche con un peso.",
+   "giusta": "kettlebell-deadlift",
+   "altre": [
+    "stiff-leg-deadlift",
+    "single-leg-rdl",
+    "rack-pull"
+   ],
+   "perche": "Peso semplice e vicino al corpo."
+  },
+  {
+   "q": "Cliente che vuole staccare pesante tenendo il busto più verticale.",
+   "giusta": "trap-bar-deadlift",
+   "altre": [
+    "good-morning",
+    "stiff-leg-deadlift",
+    "single-leg-rdl"
+   ],
+   "perche": "Il carico è ai lati, non davanti."
+  },
+  {
+   "q": "Cliente con ginocchio sensibile agli affondi in avanti: quale provi?",
+   "giusta": "reverse-lunge",
+   "altre": [
+    "forward-lunge",
+    "pistol-squat",
+    "walking-lunge"
+   ],
+   "perche": "Di solito il passo indietro si controlla meglio."
+  },
+  {
+   "q": "Atleta che prepara Hyrox: quale affondo è specifico della gara?",
+   "giusta": "sandbag-lunges",
+   "altre": [
+    "lateral-lunge",
+    "step-up",
+    "split-squat"
+   ],
+   "perche": "In gara si fanno affondi con la sacca."
+  },
+  {
+   "q": "Vuoi lavorare sul piano frontale.",
+   "giusta": "lateral-lunge",
+   "altre": [
+    "reverse-lunge",
+    "split-squat",
+    "leg-press"
+   ],
+   "perche": "Il passo è di lato."
   }
  ]
 }
