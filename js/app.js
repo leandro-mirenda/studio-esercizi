@@ -123,7 +123,7 @@ function risultati() {
 function vistaEsercizi() {
   const attrezzi = [...new Set(ES.flatMap(e => e.attr))].sort().map(a => [a, a]);
   return `<h1>Esercizi</h1>
-    <a class="carta riga tra" href="#/famiglie" style="margin-bottom:12px"><span class="riga">${ic('lista')}<span><b>Famiglie</b><br><span class="tenue">Addome, gambe, spinte e tirate</span></span></span><b>${FAM.famiglie.length}</b></a>
+    <a class="carta riga tra" href="#/famiglie" style="margin-bottom:12px"><span class="riga">${ic('lista')}<span><b>Famiglie</b><br><span class="tenue">Addome, gambe, spinte, tirate, braccia</span></span></span><b>${FAM.famiglie.length}</b></a>
     <input class="cerca" type="search" placeholder="Cerca in inglese o italiano" aria-label="Cerca" value="${esc(filtri.testo)}">
     <div class="avvolgi">${BASE.categorie.map(c => `<button class="chip" style="--c:${c.colore}" data-cat="${c.id}" aria-pressed="${filtri.cat === c.id}">${ic(c.icona)}${esc(c.breve)}</button>`).join('')}
     <button data-pref aria-pressed="${filtri.pref}">${ic('cuore')} Preferiti</button></div>
