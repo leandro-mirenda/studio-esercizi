@@ -98,7 +98,9 @@
     "pause-squat": "Ti fermi in basso, senza rimbalzo.",
     "smith-squat": "Il bilanciere scorre su un binario.",
     "hack-squat": "Macchina inclinata, schiena appoggiata.",
-    "leg-press": "Parente dello squat: spingi la pedana da seduto."
+    "leg-press": "Parente dello squat: spingi la pedana da seduto.",
+    "pendulum-squat": "Macchina che scende ad arco.",
+    "sissy-squat": "Ginocchia molto avanti, anche distese: avanzato."
    }
   },
   {
@@ -161,7 +163,8 @@
     "machine-shoulder-press": "Percorso guidato e schiena appoggiata.",
     "push-press": "Aiuti la spinta con le gambe.",
     "landmine-press": "Spinta inclinata, spesso più comoda per la spalla.",
-    "handstand-push-up": "In verticale sulle mani: avanzato."
+    "handstand-push-up": "In verticale sulle mani: avanzato.",
+    "arnold-press": "Ruoti i manubri mentre spingi."
    }
   },
   {
@@ -189,7 +192,9 @@
     "assisted-pull-up": "Elastico o macchina tolgono parte del peso.",
     "lat-pulldown": "Resti seduto e tiri giù la barra.",
     "chest-to-bar": "Il petto tocca la sbarra.",
-    "kipping-pull-up": "Usi lo slancio del corpo."
+    "kipping-pull-up": "Usi lo slancio del corpo.",
+    "straight-arm-pulldown": "Parente: braccia quasi tese, al cavo.",
+    "pullover": "Parente: sdraiato, peso dietro la testa."
    }
   },
   {
@@ -203,7 +208,9 @@
     "hammer-curl": "Palmi che si guardano.",
     "incline-dumbbell-curl": "Su panca inclinata: bicipite più allungato.",
     "preacher-curl": "Braccio appoggiato: meno slancio.",
-    "cable-curl": "Al cavo: tensione continua."
+    "cable-curl": "Al cavo: tensione continua.",
+    "concentration-curl": "Seduto, gomito contro la coscia.",
+    "reverse-curl": "Palmi verso il basso: più avambracci."
    }
   },
   {
@@ -734,6 +741,36 @@
     "leg-extension"
    ],
    "perche": "A ginocchio piegato il gastrocnemio aiuta meno."
+  },
+  {
+   "q": "Vuoi allenare il dorso senza piegare i gomiti, in piedi.",
+   "giusta": "straight-arm-pulldown",
+   "altre": [
+    "lat-pulldown",
+    "pull-up",
+    "assisted-pull-up"
+   ],
+   "perche": "Si muove soprattutto la spalla."
+  },
+  {
+   "q": "Curl a presa con i palmi verso il basso: quale scegli per gli avambracci?",
+   "giusta": "reverse-curl",
+   "altre": [
+    "cable-curl",
+    "preacher-curl",
+    "concentration-curl"
+   ],
+   "perche": "La presa prona coinvolge di più gli avambracci."
+  },
+  {
+   "q": "Cliente che slancia nel curl: variante seduta a un braccio.",
+   "giusta": "concentration-curl",
+   "altre": [
+    "barbell-curl",
+    "hammer-curl",
+    "reverse-curl"
+   ],
+   "perche": "Il gomito appoggiato limita lo slancio."
   }
  ]
 }
