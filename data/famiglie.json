@@ -191,6 +191,48 @@
     "chest-to-bar": "Il petto tocca la sbarra.",
     "kipping-pull-up": "Usi lo slancio del corpo."
    }
+  },
+  {
+   "id": "curl",
+   "nome": "Curl (bicipiti)",
+   "colore": "#5BB4FF",
+   "idea": "Piega il gomito, il braccio resta fermo.",
+   "base": "barbell-curl",
+   "varianti": {
+    "dumbbell-curl": "Un manubrio per braccio.",
+    "hammer-curl": "Palmi che si guardano.",
+    "incline-dumbbell-curl": "Su panca inclinata: bicipite più allungato.",
+    "preacher-curl": "Braccio appoggiato: meno slancio.",
+    "cable-curl": "Al cavo: tensione continua."
+   }
+  },
+  {
+   "id": "tricipiti",
+   "nome": "Tricipiti",
+   "colore": "#FF7B7B",
+   "idea": "Distendi il gomito.",
+   "base": "cable-pushdown",
+   "varianti": {
+    "rope-pushdown": "Con la corda, che apri in basso.",
+    "overhead-triceps-extension": "Braccia sopra la testa.",
+    "skull-crusher": "Sdraiato, peso verso la fronte.",
+    "dumbbell-kickback": "Busto inclinato, distendi indietro."
+   }
+  },
+  {
+   "id": "alzate",
+   "nome": "Alzate (spalle)",
+   "colore": "#FFA94D",
+   "idea": "Muovi il braccio lontano dal corpo con poco peso.",
+   "base": "lateral-raise",
+   "varianti": {
+    "cable-lateral-raise": "Al cavo, un braccio alla volta.",
+    "machine-lateral-raise": "Percorso guidato.",
+    "front-raise": "Alzi in avanti.",
+    "reverse-fly": "Busto inclinato: spalla posteriore.",
+    "reverse-pec-deck": "Come il Reverse Fly, ma alla macchina.",
+    "face-pull": "Parente: tiri la corda verso il viso."
+   }
   }
  ],
  "casi": [
@@ -493,6 +535,86 @@
     "dumbbell-row"
    ],
    "perche": "Regoli la difficoltà con l'inclinazione."
+  },
+  {
+   "q": "Cliente che nel curl dondola con la schiena: quale variante lo blocca?",
+   "giusta": "preacher-curl",
+   "altre": [
+    "barbell-curl",
+    "dumbbell-curl",
+    "hammer-curl"
+   ],
+   "perche": "Il braccio appoggiato limita lo slancio."
+  },
+  {
+   "q": "Curl con i palmi che si guardano, spesso più comodo per il polso.",
+   "giusta": "hammer-curl",
+   "altre": [
+    "barbell-curl",
+    "preacher-curl",
+    "incline-dumbbell-curl"
+   ],
+   "perche": "La presa è neutra."
+  },
+  {
+   "q": "Vuoi allenare il bicipite partendo da più allungato.",
+   "giusta": "incline-dumbbell-curl",
+   "altre": [
+    "preacher-curl",
+    "cable-curl",
+    "barbell-curl"
+   ],
+   "perche": "Il braccio resta dietro il busto."
+  },
+  {
+   "q": "Principiante: primo esercizio semplice per i tricipiti, in piedi.",
+   "giusta": "cable-pushdown",
+   "altre": [
+    "skull-crusher",
+    "overhead-triceps-extension",
+    "dumbbell-kickback"
+   ],
+   "perche": "Il cavo è facile da regolare e il peso non passa sopra il viso."
+  },
+  {
+   "q": "Vuoi il tricipite in allungamento, con le braccia in alto.",
+   "giusta": "overhead-triceps-extension",
+   "altre": [
+    "rope-pushdown",
+    "dumbbell-kickback",
+    "cable-pushdown"
+   ],
+   "perche": "Sopra la testa il capo lungo è più allungato."
+  },
+  {
+   "q": "Principiante che alza le spalle nelle alzate laterali: quale percorso guidato provi?",
+   "giusta": "machine-lateral-raise",
+   "altre": [
+    "lateral-raise",
+    "front-raise",
+    "cable-lateral-raise"
+   ],
+   "perche": "La macchina guida il gesto. Riduci anche il carico."
+  },
+  {
+   "q": "Vuoi allenare la spalla posteriore senza reggere il busto inclinato.",
+   "giusta": "reverse-pec-deck",
+   "altre": [
+    "reverse-fly",
+    "front-raise",
+    "lateral-raise"
+   ],
+   "perche": "Il petto è appoggiato."
+  },
+  {
+   "q": "Cliente che fa molte spinte: quale tirata con la corda aggiungi per la spalla posteriore?",
+   "giusta": "face-pull",
+   "altre": [
+    "front-raise",
+    "rope-pushdown",
+    "cable-curl"
+   ],
+   "perche": "Allena spalla posteriore e rotatori esterni."
   }
  ]
 }
