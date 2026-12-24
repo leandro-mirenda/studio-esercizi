@@ -65,7 +65,7 @@ const statoDi = id => io.stato[id] || 'nuovo';
 
 function scheda(e) {
   const v = VIDEO[e.id];
-  const mini = v ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="" loading="lazy">` : ic(cat(e.cat[0]).icona);
+  const mini = DISEGNI.ha(e.id) ? DISEGNI.mini(e) : MANICHINO.ha(e.id) ? MANICHINO.mini(e) : v ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="" loading="lazy">` : ic(cat(e.cat[0]).icona);
   return `<a class="es" href="#/e/${e.id}" style="--c:${colore(e)}"><span class="mini">${mini}</span><span class="corpo">
     <strong>${esc(e.nome)}</strong><span class="tenue">${esc(e.it)}</span>
     <span class="avvolgi">${tagCat(e)}</span></span>${io.pref[e.id] ? `<span aria-label="Preferito" style="color:#B3261E">${ic('cuore')}</span>` : ''}</a>`;
@@ -160,7 +160,7 @@ function vistaScheda(e) {
     <div class="riga tra"><button data-indietro aria-label="Indietro">${ic('indietro')}</button>
       <button data-cuore="${e.id}" aria-pressed="${!!io.pref[e.id]}">${ic('cuore')} Preferito</button></div>
     <h1 style="margin-top:12px">${esc(e.nome)}</h1><p class="tenue">${esc(e.it)}</p>
-    ${video}
+    ${DISEGNI.ha(e.id) ? DISEGNI.scheda(e) : MANICHINO.ha(e.id) ? `${MANICHINO.scheda(e)}<p class="tenue">Rosso: lavora di più. Giallo: aiuta.</p>` : video}
     <div class="avvolgi">${tagCat(e)}<span class="tag neutro">${esc(BASE.livelli[e.liv])}</span>
       ${e.prep ? '<span class="tag neutro">Preparazione Hyrox (non è in gara)</span>' : ''}
       ${e.sotto && e.cat.includes('cf') ? `<span class="tag neutro">${esc(BASE.sottocategorie[e.sotto])}</span>` : ''}
@@ -180,6 +180,7 @@ function vistaScheda(e) {
     <h2>${ic('timer')}Serie e tempi indicativi</h2><div class="carta">${e.dosi.map(([o, t]) => `<p><b>${esc(o)}:</b> ${esc(t)}</p>`).join('')}</div>
     ${e.standard ? `<h2>Standard ufficiale</h2><div class="carta"><p>${esc(e.standard.testo)}</p><a class="tenue" style="text-decoration:underline" target="_blank" rel="noopener" href="${esc(e.standard.fonte)}">Fonte CrossFit</a></div>` : ''}
     <h2>${ic('att')}Precauzioni</h2><div class="carta" style="border:2px solid #7A5A00"><ul class="lista">${e.prec.map(p => punto('att', 'att', esc(p))).join('')}</ul></div>
+    ${(DISEGNI.ha(e.id) || MANICHINO.ha(e.id)) && v ? `<details class="vedi-video"><summary>${ic('play')}Guarda il video</summary>${video}</details>` : ''}
     <h2>${ic('matita')}Le mie note</h2><textarea data-nota="${e.id}" aria-label="Le mie note" placeholder="Scrivi qui. Si salva da solo.">${esc(io.note[e.id] || '')}</textarea></div>`;
 }
 
@@ -196,6 +197,7 @@ function vistaCorpo() {
 function vistaImpostazioni() {
   return `<div class="riga"><a class="tasto" href="#/home" aria-label="Indietro">${ic('indietro')}</a><h1>Impostazioni</h1></div>
     <h2>Lettura</h2><button data-grande aria-pressed="${io.grande}">Testo più grande</button>
+    <h2>Crediti</h2><p class="tenue">Disegni degli esercizi: <a style="text-decoration:underline" target="_blank" rel="noopener" href="https://github.com/everkinetic/data">Everkinetic</a>, licenza <a style="text-decoration:underline" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>. Ritagliati.</p>
     <h2>Backup</h2><div class="carta"><p>Note, preferiti e progressi stanno solo su questo dispositivo. Salva un backup ogni tanto.</p>
     <div class="avvolgi" style="margin-top:12px"><button data-esporta>Esporta backup</button>
     <button data-importa>Importa backup</button><input type="file" accept="application/json,.json" id="file" hidden></div>
