@@ -95,3 +95,18 @@ input.quanto{width:92px;background:var(--carta2);border:1px solid var(--bordo);b
 .confronto{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
 .confronto .carta{padding:12px;font-size:.9rem}
 .confronto ul.lista li{display:list-item;margin:8px 0 0;line-height:1.5}
+
+/* manichino */
+.manichino{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin:12px 0 4px}
+.manichino figure{margin:0;background:var(--carta);border:1px solid var(--bordo);border-radius:14px;padding:6px 4px;text-align:center}
+.manichino svg{width:100%;height:auto;max-height:260px}
+.manichino figcaption{font-size:.82rem;color:var(--tenue)}
+.es .mini svg{width:100%;height:100%}
+.vedi-video{margin-top:16px}
+.vedi-video summary{cursor:pointer;padding:10px 0;color:var(--accento);display:flex;gap:8px;align-items:center}
+
+.disegni figure{background:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.disegni img{width:100%;height:auto;max-height:260px;object-fit:contain}
+.es .mini img.disegno{object-fit:contain;background:#fff;padding:2px}
+.credito{font-size:.75rem}
+.es .mini:has(img.disegno){height:100px;background:#fff;border:1px solid var(--bordo)}
